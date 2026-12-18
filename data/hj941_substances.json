@@ -1,0 +1,3922 @@
+[
+ {
+  "no": 1,
+  "part": "第一部分",
+  "part_name": "有毒气态物质",
+  "name": "光气",
+  "cas": "75-44-5",
+  "meta": "a",
+  "qty": 0.25,
+  "ref": false
+ },
+ {
+  "no": 2,
+  "part": "第一部分",
+  "part_name": "有毒气态物质",
+  "name": "乙烯酮",
+  "cas": "463-51-4",
+  "meta": "a",
+  "qty": 0.25,
+  "ref": false
+ },
+ {
+  "no": 3,
+  "part": "第一部分",
+  "part_name": "有毒气态物质",
+  "name": "硒化氢",
+  "cas": "7783-07-5",
+  "meta": "b",
+  "qty": 0.25,
+  "ref": false
+ },
+ {
+  "no": 4,
+  "part": "第一部分",
+  "part_name": "有毒气态物质",
+  "name": "二氟化氧",
+  "cas": "7783-41-7",
+  "meta": "",
+  "qty": 0.25,
+  "ref": false
+ },
+ {
+  "no": 5,
+  "part": "第一部分",
+  "part_name": "有毒气态物质",
+  "name": "砷化氢",
+  "cas": "7784-42-1",
+  "meta": "a",
+  "qty": 0.25,
+  "ref": false
+ },
+ {
+  "no": 6,
+  "part": "第一部分",
+  "part_name": "有毒气态物质",
+  "name": "甲醛",
+  "cas": "50-00-0",
+  "meta": "a, c, d",
+  "qty": 0.5,
+  "ref": false
+ },
+ {
+  "no": 7,
+  "part": "第一部分",
+  "part_name": "有毒气态物质",
+  "name": "乙二腈",
+  "cas": "460-19-5",
+  "meta": "",
+  "qty": 0.5,
+  "ref": false
+ },
+ {
+  "no": 8,
+  "part": "第一部分",
+  "part_name": "有毒气态物质",
+  "name": "氟",
+  "cas": "7782-41-4",
+  "meta": "e",
+  "qty": 0.5,
+  "ref": false
+ },
+ {
+  "no": 9,
+  "part": "第一部分",
+  "part_name": "有毒气态物质",
+  "name": "二氧化氯",
+  "cas": "10049-04-4",
+  "meta": "e",
+  "qty": 0.5,
+  "ref": false
+ },
+ {
+  "no": 10,
+  "part": "第一部分",
+  "part_name": "有毒气态物质",
+  "name": "一氧化氮",
+  "cas": "10102-43-9",
+  "meta": "e",
+  "qty": 0.5,
+  "ref": false
+ },
+ {
+  "no": 11,
+  "part": "第一部分",
+  "part_name": "有毒气态物质",
+  "name": "氯气",
+  "cas": "7782-50-5",
+  "meta": "a, b, c, d",
+  "qty": 1.0,
+  "ref": false
+ },
+ {
+  "no": 12,
+  "part": "第一部分",
+  "part_name": "有毒气态物质",
+  "name": "四氟化硫",
+  "cas": "7783-60-0",
+  "meta": "",
+  "qty": 1.0,
+  "ref": false
+ },
+ {
+  "no": 13,
+  "part": "第一部分",
+  "part_name": "有毒气态物质",
+  "name": "磷化氢",
+  "cas": "7803-51-2",
+  "meta": "e",
+  "qty": 1.0,
+  "ref": false
+ },
+ {
+  "no": 14,
+  "part": "第一部分",
+  "part_name": "有毒气态物质",
+  "name": "二氧化氮",
+  "cas": "10102-44-0",
+  "meta": "e",
+  "qty": 1.0,
+  "ref": false
+ },
+ {
+  "no": 15,
+  "part": "第一部分",
+  "part_name": "有毒气态物质",
+  "name": "乙硼烷",
+  "cas": "19287-45-7",
+  "meta": "",
+  "qty": 1.0,
+  "ref": false
+ },
+ {
+  "no": 16,
+  "part": "第一部分",
+  "part_name": "有毒气态物质",
+  "name": "三甲胺",
+  "cas": "75-50-3",
+  "meta": "a",
+  "qty": 2.5,
+  "ref": false
+ },
+ {
+  "no": 17,
+  "part": "第一部分",
+  "part_name": "有毒气态物质",
+  "name": "羰基硫",
+  "cas": "463-58-1",
+  "meta": "",
+  "qty": 2.5,
+  "ref": false
+ },
+ {
+  "no": 18,
+  "part": "第一部分",
+  "part_name": "有毒气态物质",
+  "name": "二氧化硫",
+  "cas": "7446-09-5",
+  "meta": "a, b, d",
+  "qty": 2.5,
+  "ref": false
+ },
+ {
+  "no": 19,
+  "part": "第一部分",
+  "part_name": "有毒气态物质",
+  "name": "过氯酰氟",
+  "cas": "7616-94-6",
+  "meta": "",
+  "qty": 2.5,
+  "ref": false
+ },
+ {
+  "no": 20,
+  "part": "第一部分",
+  "part_name": "有毒气态物质",
+  "name": "三氟化硼",
+  "cas": "7637-07-2",
+  "meta": "e",
+  "qty": 2.5,
+  "ref": false
+ },
+ {
+  "no": 21,
+  "part": "第一部分",
+  "part_name": "有毒气态物质",
+  "name": "氯化氢",
+  "cas": "7647-01-0",
+  "meta": "a, c",
+  "qty": 2.5,
+  "ref": false
+ },
+ {
+  "no": 22,
+  "part": "第一部分",
+  "part_name": "有毒气态物质",
+  "name": "硫化氢",
+  "cas": "7783-06-4",
+  "meta": "a",
+  "qty": 2.5,
+  "ref": false
+ },
+ {
+  "no": 23,
+  "part": "第一部分",
+  "part_name": "有毒气态物质",
+  "name": "锑化氢",
+  "cas": "7803-52-3",
+  "meta": "",
+  "qty": 2.5,
+  "ref": false
+ },
+ {
+  "no": 24,
+  "part": "第一部分",
+  "part_name": "有毒气态物质",
+  "name": "硅烷",
+  "cas": "7803-62-5",
+  "meta": "e",
+  "qty": 2.5,
+  "ref": false
+ },
+ {
+  "no": 25,
+  "part": "第一部分",
+  "part_name": "有毒气态物质",
+  "name": "溴化氢",
+  "cas": "10035-10-6",
+  "meta": "",
+  "qty": 2.5,
+  "ref": false
+ },
+ {
+  "no": 26,
+  "part": "第一部分",
+  "part_name": "有毒气态物质",
+  "name": "三氯化硼",
+  "cas": "10294-34-5",
+  "meta": "",
+  "qty": 2.5,
+  "ref": false
+ },
+ {
+  "no": 27,
+  "part": "第一部分",
+  "part_name": "有毒气态物质",
+  "name": "甲硫醇",
+  "cas": "74-93-1",
+  "meta": "b",
+  "qty": 5.0,
+  "ref": false
+ },
+ {
+  "no": 28,
+  "part": "第一部分",
+  "part_name": "有毒气态物质",
+  "name": "氨气",
+  "cas": "7664-41-7",
+  "meta": "a, c",
+  "qty": 5.0,
+  "ref": false
+ },
+ {
+  "no": 29,
+  "part": "第一部分",
+  "part_name": "有毒气态物质",
+  "name": "溴甲烷",
+  "cas": "74-83-9",
+  "meta": "b",
+  "qty": 7.5,
+  "ref": false
+ },
+ {
+  "no": 30,
+  "part": "第一部分",
+  "part_name": "有毒气态物质",
+  "name": "环氧乙烷",
+  "cas": "75-21-8",
+  "meta": "c",
+  "qty": 7.5,
+  "ref": false
+ },
+ {
+  "no": 31,
+  "part": "第一部分",
+  "part_name": "有毒气态物质",
+  "name": "二氯丙烷",
+  "cas": "78-87-5",
+  "meta": "b",
+  "qty": 7.5,
+  "ref": false
+ },
+ {
+  "no": 32,
+  "part": "第一部分",
+  "part_name": "有毒气态物质",
+  "name": "氯化氰",
+  "cas": "506-77-4",
+  "meta": "a",
+  "qty": 7.5,
+  "ref": false
+ },
+ {
+  "no": 33,
+  "part": "第一部分",
+  "part_name": "有毒气态物质",
+  "name": "一氧化碳",
+  "cas": "630-08-0",
+  "meta": "e",
+  "qty": 7.5,
+  "ref": false
+ },
+ {
+  "no": 34,
+  "part": "第一部分",
+  "part_name": "有毒气态物质",
+  "name": "煤气",
+  "cas": "/",
+  "meta": "a, c",
+  "qty": 7.5,
+  "ref": false
+ },
+ {
+  "no": 35,
+  "part": "第一部分",
+  "part_name": "有毒气态物质",
+  "name": "氯甲烷",
+  "cas": "74-87-3",
+  "meta": "a",
+  "qty": 10.0,
+  "ref": false
+ },
+ {
+  "no": 36,
+  "part": "第一部分",
+  "part_name": "有毒气态物质",
+  "name": "乙胺",
+  "cas": "75-04-7",
+  "meta": "",
+  "qty": 10.0,
+  "ref": false
+ },
+ {
+  "no": 37,
+  "part": "第二部分",
+  "part_name": "易燃易爆气态物质",
+  "name": "甲胺",
+  "cas": "74-89-5",
+  "meta": "c",
+  "qty": 5.0,
+  "ref": false
+ },
+ {
+  "no": 38,
+  "part": "第二部分",
+  "part_name": "易燃易爆气态物质",
+  "name": "氯乙烷",
+  "cas": "75-00-3",
+  "meta": "e",
+  "qty": 5.0,
+  "ref": false
+ },
+ {
+  "no": 39,
+  "part": "第二部分",
+  "part_name": "易燃易爆气态物质",
+  "name": "氯乙烯",
+  "cas": "75-01-4",
+  "meta": "e",
+  "qty": 5.0,
+  "ref": false
+ },
+ {
+  "no": 40,
+  "part": "第二部分",
+  "part_name": "易燃易爆气态物质",
+  "name": "氟乙烯",
+  "cas": "75-02-5",
+  "meta": "",
+  "qty": 5.0,
+  "ref": false
+ },
+ {
+  "no": 41,
+  "part": "第二部分",
+  "part_name": "易燃易爆气态物质",
+  "name": "1,1-二氟乙烷",
+  "cas": "75-37-6",
+  "meta": "",
+  "qty": 5.0,
+  "ref": false
+ },
+ {
+  "no": 42,
+  "part": "第二部分",
+  "part_name": "易燃易爆气态物质",
+  "name": "1,1-二氟乙烯",
+  "cas": "75-38-7",
+  "meta": "",
+  "qty": 5.0,
+  "ref": false
+ },
+ {
+  "no": 43,
+  "part": "第二部分",
+  "part_name": "易燃易爆气态物质",
+  "name": "三氟氯乙烯",
+  "cas": "79-38-9",
+  "meta": "",
+  "qty": 5.0,
+  "ref": false
+ },
+ {
+  "no": 44,
+  "part": "第二部分",
+  "part_name": "易燃易爆气态物质",
+  "name": "四氟乙烯",
+  "cas": "116-14-3",
+  "meta": "e",
+  "qty": 5.0,
+  "ref": false
+ },
+ {
+  "no": 45,
+  "part": "第二部分",
+  "part_name": "易燃易爆气态物质",
+  "name": "二甲胺",
+  "cas": "124-40-3",
+  "meta": "a",
+  "qty": 5.0,
+  "ref": false
+ },
+ {
+  "no": 46,
+  "part": "第二部分",
+  "part_name": "易燃易爆气态物质",
+  "name": "三氟溴乙烯",
+  "cas": "598-73-2",
+  "meta": "",
+  "qty": 5.0,
+  "ref": false
+ },
+ {
+  "no": 47,
+  "part": "第二部分",
+  "part_name": "易燃易爆气态物质",
+  "name": "二氯硅烷",
+  "cas": "4109-96-0",
+  "meta": "",
+  "qty": 5.0,
+  "ref": false
+ },
+ {
+  "no": 48,
+  "part": "第二部分",
+  "part_name": "易燃易爆气态物质",
+  "name": "一氧化二氯",
+  "cas": "7791-21-1",
+  "meta": "",
+  "qty": 5.0,
+  "ref": false
+ },
+ {
+  "no": 49,
+  "part": "第二部分",
+  "part_name": "易燃易爆气态物质",
+  "name": "甲烷",
+  "cas": "74-82-8",
+  "meta": "a",
+  "qty": 10.0,
+  "ref": false
+ },
+ {
+  "no": 50,
+  "part": "第二部分",
+  "part_name": "易燃易爆气态物质",
+  "name": "乙烷",
+  "cas": "74-84-0",
+  "meta": "",
+  "qty": 10.0,
+  "ref": false
+ },
+ {
+  "no": 51,
+  "part": "第二部分",
+  "part_name": "易燃易爆气态物质",
+  "name": "乙烯",
+  "cas": "74-85-1",
+  "meta": "a, b",
+  "qty": 10.0,
+  "ref": false
+ },
+ {
+  "no": 52,
+  "part": "第二部分",
+  "part_name": "易燃易爆气态物质",
+  "name": "乙炔",
+  "cas": "74-86-2",
+  "meta": "e",
+  "qty": 10.0,
+  "ref": false
+ },
+ {
+  "no": 53,
+  "part": "第二部分",
+  "part_name": "易燃易爆气态物质",
+  "name": "丙烷",
+  "cas": "74-98-6",
+  "meta": "e",
+  "qty": 10.0,
+  "ref": false
+ },
+ {
+  "no": 54,
+  "part": "第二部分",
+  "part_name": "易燃易爆气态物质",
+  "name": "丙炔",
+  "cas": "74-99-7",
+  "meta": "",
+  "qty": 10.0,
+  "ref": false
+ },
+ {
+  "no": 55,
+  "part": "第二部分",
+  "part_name": "易燃易爆气态物质",
+  "name": "环丙烷",
+  "cas": "75-19-4",
+  "meta": "",
+  "qty": 10.0,
+  "ref": false
+ },
+ {
+  "no": 56,
+  "part": "第二部分",
+  "part_name": "易燃易爆气态物质",
+  "name": "异丁烷",
+  "cas": "75-28-5",
+  "meta": "e",
+  "qty": 10.0,
+  "ref": false
+ },
+ {
+  "no": 57,
+  "part": "第二部分",
+  "part_name": "易燃易爆气态物质",
+  "name": "丁烷",
+  "cas": "106-97-8",
+  "meta": "a",
+  "qty": 10.0,
+  "ref": false
+ },
+ {
+  "no": 58,
+  "part": "第二部分",
+  "part_name": "易燃易爆气态物质",
+  "name": "1-丁烯",
+  "cas": "106-98-9",
+  "meta": "",
+  "qty": 10.0,
+  "ref": false
+ },
+ {
+  "no": 59,
+  "part": "第二部分",
+  "part_name": "易燃易爆气态物质",
+  "name": "1,3-丁二烯",
+  "cas": "106-99-0",
+  "meta": "b",
+  "qty": 10.0,
+  "ref": false
+ },
+ {
+  "no": 60,
+  "part": "第二部分",
+  "part_name": "易燃易爆气态物质",
+  "name": "乙基乙炔",
+  "cas": "107-00-6",
+  "meta": "",
+  "qty": 10.0,
+  "ref": false
+ },
+ {
+  "no": 61,
+  "part": "第二部分",
+  "part_name": "易燃易爆气态物质",
+  "name": "2-丁烯",
+  "cas": "107-01-7",
+  "meta": "",
+  "qty": 10.0,
+  "ref": false
+ },
+ {
+  "no": 62,
+  "part": "第二部分",
+  "part_name": "易燃易爆气态物质",
+  "name": "乙烯基甲醚",
+  "cas": "107-25-5",
+  "meta": "",
+  "qty": 10.0,
+  "ref": false
+ },
+ {
+  "no": 63,
+  "part": "第二部分",
+  "part_name": "易燃易爆气态物质",
+  "name": "丙烯",
+  "cas": "115-07-1",
+  "meta": "c",
+  "qty": 10.0,
+  "ref": false
+ },
+ {
+  "no": 64,
+  "part": "第二部分",
+  "part_name": "易燃易爆气态物质",
+  "name": "二甲醚",
+  "cas": "115-10-6",
+  "meta": "e",
+  "qty": 10.0,
+  "ref": false
+ },
+ {
+  "no": 65,
+  "part": "第二部分",
+  "part_name": "易燃易爆气态物质",
+  "name": "异丁烯",
+  "cas": "115-11-7",
+  "meta": "e",
+  "qty": 10.0,
+  "ref": false
+ },
+ {
+  "no": 66,
+  "part": "第二部分",
+  "part_name": "易燃易爆气态物质",
+  "name": "丙二烯",
+  "cas": "463-49-0",
+  "meta": "",
+  "qty": 10.0,
+  "ref": false
+ },
+ {
+  "no": 67,
+  "part": "第二部分",
+  "part_name": "易燃易爆气态物质",
+  "name": "2,2-二甲基丙烷",
+  "cas": "463-82-1",
+  "meta": "",
+  "qty": 10.0,
+  "ref": false
+ },
+ {
+  "no": 68,
+  "part": "第二部分",
+  "part_name": "易燃易爆气态物质",
+  "name": "顺-2-丁烯",
+  "cas": "590-18-1",
+  "meta": "",
+  "qty": 10.0,
+  "ref": false
+ },
+ {
+  "no": 69,
+  "part": "第二部分",
+  "part_name": "易燃易爆气态物质",
+  "name": "反式-2-丁烯",
+  "cas": "624-64-6",
+  "meta": "",
+  "qty": 10.0,
+  "ref": false
+ },
+ {
+  "no": 70,
+  "part": "第二部分",
+  "part_name": "易燃易爆气态物质",
+  "name": "乙烯基乙炔",
+  "cas": "689-97-4",
+  "meta": "e",
+  "qty": 10.0,
+  "ref": false
+ },
+ {
+  "no": 71,
+  "part": "第二部分",
+  "part_name": "易燃易爆气态物质",
+  "name": "氢气",
+  "cas": "1333-74-0",
+  "meta": "e",
+  "qty": 10.0,
+  "ref": false
+ },
+ {
+  "no": 72,
+  "part": "第二部分",
+  "part_name": "易燃易爆气态物质",
+  "name": "丁烯",
+  "cas": "25167-67-3",
+  "meta": "",
+  "qty": 10.0,
+  "ref": false
+ },
+ {
+  "no": 73,
+  "part": "第二部分",
+  "part_name": "易燃易爆气态物质",
+  "name": "石油气",
+  "cas": "68476-85-7",
+  "meta": "b",
+  "qty": 10.0,
+  "ref": false
+ },
+ {
+  "no": 74,
+  "part": "第三部分",
+  "part_name": "有毒液态物质",
+  "name": "三氯硝基甲烷",
+  "cas": "76-06-2",
+  "meta": "",
+  "qty": 0.25,
+  "ref": false
+ },
+ {
+  "no": 75,
+  "part": "第三部分",
+  "part_name": "有毒液态物质",
+  "name": "硫酸二甲酯",
+  "cas": "77-78-1",
+  "meta": "c",
+  "qty": 0.25,
+  "ref": false
+ },
+ {
+  "no": 76,
+  "part": "第三部分",
+  "part_name": "有毒液态物质",
+  "name": "氟乙酸甲酯",
+  "cas": "453-18-9",
+  "meta": "a",
+  "qty": 0.25,
+  "ref": false
+ },
+ {
+  "no": 77,
+  "part": "第三部分",
+  "part_name": "有毒液态物质",
+  "name": "戊硼烷",
+  "cas": "19624-22-7",
+  "meta": "",
+  "qty": 0.25,
+  "ref": false
+ },
+ {
+  "no": 78,
+  "part": "第三部分",
+  "part_name": "有毒液态物质",
+  "name": "乙拌磷",
+  "cas": "298-04-4",
+  "meta": "d",
+  "qty": 0.5,
+  "ref": false
+ },
+ {
+  "no": 79,
+  "part": "第三部分",
+  "part_name": "有毒液态物质",
+  "name": "二氯甲醚",
+  "cas": "542-88-1",
+  "meta": "",
+  "qty": 0.5,
+  "ref": false
+ },
+ {
+  "no": 80,
+  "part": "第三部分",
+  "part_name": "有毒液态物质",
+  "name": "汞",
+  "cas": "7439-97-6",
+  "meta": "d",
+  "qty": 0.5,
+  "ref": false
+ },
+ {
+  "no": 81,
+  "part": "第三部分",
+  "part_name": "有毒液态物质",
+  "name": "氯磺酸",
+  "cas": "7790-94-5",
+  "meta": "b/氯化氢",
+  "qty": 0.5,
+  "ref": false
+ },
+ {
+  "no": 82,
+  "part": "第三部分",
+  "part_name": "有毒液态物质",
+  "name": "羰基镍",
+  "cas": "13463-39-3",
+  "meta": "e",
+  "qty": 0.5,
+  "ref": false
+ },
+ {
+  "no": 83,
+  "part": "第三部分",
+  "part_name": "有毒液态物质",
+  "name": "氰化氢",
+  "cas": "74-90-8",
+  "meta": "b",
+  "qty": 1.0,
+  "ref": false
+ },
+ {
+  "no": 84,
+  "part": "第三部分",
+  "part_name": "有毒液态物质",
+  "name": "苯乙腈",
+  "cas": "140-29-4",
+  "meta": "e",
+  "qty": 1.0,
+  "ref": false
+ },
+ {
+  "no": 85,
+  "part": "第三部分",
+  "part_name": "有毒液态物质",
+  "name": "异氰酸甲酯",
+  "cas": "624-83-9",
+  "meta": "a",
+  "qty": 1.0,
+  "ref": false
+ },
+ {
+  "no": 86,
+  "part": "第三部分",
+  "part_name": "有毒液态物质",
+  "name": "丙烯酰氯",
+  "cas": "814-68-6",
+  "meta": "",
+  "qty": 1.0,
+  "ref": false
+ },
+ {
+  "no": 87,
+  "part": "第三部分",
+  "part_name": "有毒液态物质",
+  "name": "四氯化钛",
+  "cas": "7550-45-0",
+  "meta": "c/氯化氢",
+  "qty": 1.0,
+  "ref": false
+ },
+ {
+  "no": 88,
+  "part": "第三部分",
+  "part_name": "有毒液态物质",
+  "name": "氢氟酸",
+  "cas": "7664-39-3",
+  "meta": "a, c",
+  "qty": 1.0,
+  "ref": false
+ },
+ {
+  "no": 89,
+  "part": "第三部分",
+  "part_name": "有毒液态物质",
+  "name": "五羰基铁",
+  "cas": "13463-40-6",
+  "meta": "",
+  "qty": 1.0,
+  "ref": false
+ },
+ {
+  "no": 90,
+  "part": "第三部分",
+  "part_name": "有毒液态物质",
+  "name": "敌敌畏",
+  "cas": "62-73-7",
+  "meta": "c",
+  "qty": 2.5,
+  "ref": false
+ },
+ {
+  "no": 91,
+  "part": "第三部分",
+  "part_name": "有毒液态物质",
+  "name": "四甲基铅",
+  "cas": "75-74-1",
+  "meta": "",
+  "qty": 2.5,
+  "ref": false
+ },
+ {
+  "no": 92,
+  "part": "第三部分",
+  "part_name": "有毒液态物质",
+  "name": "二甲基二氯硅烷",
+  "cas": "75-78-5",
+  "meta": "a/氯化氢",
+  "qty": 2.5,
+  "ref": false
+ },
+ {
+  "no": 93,
+  "part": "第三部分",
+  "part_name": "有毒液态物质",
+  "name": "甲基三氯硅烷",
+  "cas": "75-79-6",
+  "meta": "氯化氢",
+  "qty": 2.5,
+  "ref": false
+ },
+ {
+  "no": 94,
+  "part": "第三部分",
+  "part_name": "有毒液态物质",
+  "name": "丙酮氰醇",
+  "cas": "75-86-5",
+  "meta": "c/氰化氢",
+  "qty": 2.5,
+  "ref": false
+ },
+ {
+  "no": 95,
+  "part": "第三部分",
+  "part_name": "有毒液态物质",
+  "name": "四乙基铅",
+  "cas": "78-00-2",
+  "meta": "a",
+  "qty": 2.5,
+  "ref": false
+ },
+ {
+  "no": 96,
+  "part": "第三部分",
+  "part_name": "有毒液态物质",
+  "name": "氯甲酸甲酯",
+  "cas": "79-22-1",
+  "meta": "",
+  "qty": 2.5,
+  "ref": false
+ },
+ {
+  "no": 97,
+  "part": "第三部分",
+  "part_name": "有毒液态物质",
+  "name": "丙烯醛",
+  "cas": "107-02-8",
+  "meta": "b",
+  "qty": 2.5,
+  "ref": false
+ },
+ {
+  "no": 98,
+  "part": "第三部分",
+  "part_name": "有毒液态物质",
+  "name": "氯甲基甲醚",
+  "cas": "107-30-2",
+  "meta": "",
+  "qty": 2.5,
+  "ref": false
+ },
+ {
+  "no": 99,
+  "part": "第三部分",
+  "part_name": "有毒液态物质",
+  "name": "呋喃",
+  "cas": "110-00-9",
+  "meta": "",
+  "qty": 2.5,
+  "ref": false
+ },
+ {
+  "no": 100,
+  "part": "第三部分",
+  "part_name": "有毒液态物质",
+  "name": "己二腈",
+  "cas": "111-69-3",
+  "meta": "b",
+  "qty": 2.5,
+  "ref": false
+ },
+ {
+  "no": 101,
+  "part": "第三部分",
+  "part_name": "有毒液态物质",
+  "name": "1,2,4-三氯代苯",
+  "cas": "120-82-1",
+  "meta": "",
+  "qty": 2.5,
+  "ref": false
+ },
+ {
+  "no": 102,
+  "part": "第三部分",
+  "part_name": "有毒液态物质",
+  "name": "甲基丙烯腈",
+  "cas": "126-98-7",
+  "meta": "",
+  "qty": 2.5,
+  "ref": false
+ },
+ {
+  "no": 103,
+  "part": "第三部分",
+  "part_name": "有毒液态物质",
+  "name": "氯甲酸三氯甲酯",
+  "cas": "503-38-8",
+  "meta": "b",
+  "qty": 2.5,
+  "ref": false
+ },
+ {
+  "no": 104,
+  "part": "第三部分",
+  "part_name": "有毒液态物质",
+  "name": "溴化氰",
+  "cas": "506-68-3",
+  "meta": "",
+  "qty": 2.5,
+  "ref": false
+ },
+ {
+  "no": 105,
+  "part": "第三部分",
+  "part_name": "有毒液态物质",
+  "name": "环氧溴丙烷",
+  "cas": "3132-64-7",
+  "meta": "",
+  "qty": 2.5,
+  "ref": false
+ },
+ {
+  "no": 106,
+  "part": "第三部分",
+  "part_name": "有毒液态物质",
+  "name": "溴",
+  "cas": "7726-95-6",
+  "meta": "a",
+  "qty": 2.5,
+  "ref": false
+ },
+ {
+  "no": 107,
+  "part": "第三部分",
+  "part_name": "有毒液态物质",
+  "name": "一氯化硫",
+  "cas": "10025-67-9",
+  "meta": "氯化氢，硫化氢",
+  "qty": 2.5,
+  "ref": false
+ },
+ {
+  "no": 108,
+  "part": "第三部分",
+  "part_name": "有毒液态物质",
+  "name": "氧氯化磷",
+  "cas": "10025-87-3",
+  "meta": "e/氯化氢",
+  "qty": 2.5,
+  "ref": false
+ },
+ {
+  "no": 109,
+  "part": "第三部分",
+  "part_name": "有毒液态物质",
+  "name": "硫氢化钠",
+  "cas": "16721-80-5",
+  "meta": "a",
+  "qty": 2.5,
+  "ref": false
+ },
+ {
+  "no": 110,
+  "part": "第三部分",
+  "part_name": "有毒液态物质",
+  "name": "甲苯二异氰酸酯",
+  "cas": "26471-62-5",
+  "meta": "b",
+  "qty": 2.5,
+  "ref": false
+ },
+ {
+  "no": 111,
+  "part": "第三部分",
+  "part_name": "有毒液态物质",
+  "name": "苯胺",
+  "cas": "62-53-3",
+  "meta": "b, c",
+  "qty": 5.0,
+  "ref": false
+ },
+ {
+  "no": 112,
+  "part": "第三部分",
+  "part_name": "有毒液态物质",
+  "name": "过氧乙酸",
+  "cas": "79-21-0",
+  "meta": "e",
+  "qty": 5.0,
+  "ref": false
+ },
+ {
+  "no": 113,
+  "part": "第三部分",
+  "part_name": "有毒液态物质",
+  "name": "1,2,3-三氯代苯",
+  "cas": "87-61-6",
+  "meta": "",
+  "qty": 5.0,
+  "ref": false
+ },
+ {
+  "no": 114,
+  "part": "第三部分",
+  "part_name": "有毒液态物质",
+  "name": "甲苯-2,6-二异氰酸酯",
+  "cas": "91-08-7",
+  "meta": "",
+  "qty": 5.0,
+  "ref": false
+ },
+ {
+  "no": 115,
+  "part": "第三部分",
+  "part_name": "有毒液态物质",
+  "name": "2-氯苯胺",
+  "cas": "95-51-2",
+  "meta": "",
+  "qty": 5.0,
+  "ref": false
+ },
+ {
+  "no": 116,
+  "part": "第三部分",
+  "part_name": "有毒液态物质",
+  "name": "2-氯乙醇",
+  "cas": "107-07-3",
+  "meta": "",
+  "qty": 5.0,
+  "ref": false
+ },
+ {
+  "no": 117,
+  "part": "第三部分",
+  "part_name": "有毒液态物质",
+  "name": "3-氨基丙烯",
+  "cas": "107-11-9",
+  "meta": "",
+  "qty": 5.0,
+  "ref": false
+ },
+ {
+  "no": 118,
+  "part": "第三部分",
+  "part_name": "有毒液态物质",
+  "name": "丙腈",
+  "cas": "107-12-0",
+  "meta": "",
+  "qty": 5.0,
+  "ref": false
+ },
+ {
+  "no": 119,
+  "part": "第三部分",
+  "part_name": "有毒液态物质",
+  "name": "氯苯",
+  "cas": "108-90-7",
+  "meta": "e",
+  "qty": 5.0,
+  "ref": false
+ },
+ {
+  "no": 120,
+  "part": "第三部分",
+  "part_name": "有毒液态物质",
+  "name": "氯甲酸正丙酯",
+  "cas": "109-61-5",
+  "meta": "",
+  "qty": 5.0,
+  "ref": false
+ },
+ {
+  "no": 121,
+  "part": "第三部分",
+  "part_name": "有毒液态物质",
+  "name": "丁酰氯",
+  "cas": "141-75-3",
+  "meta": "e/氯化氢",
+  "qty": 5.0,
+  "ref": false
+ },
+ {
+  "no": 122,
+  "part": "第三部分",
+  "part_name": "有毒液态物质",
+  "name": "乙撑亚胺",
+  "cas": "151-56-4",
+  "meta": "",
+  "qty": 5.0,
+  "ref": false
+ },
+ {
+  "no": 123,
+  "part": "第三部分",
+  "part_name": "有毒液态物质",
+  "name": "四硝基甲烷",
+  "cas": "509-14-8",
+  "meta": "e",
+  "qty": 5.0,
+  "ref": false
+ },
+ {
+  "no": 124,
+  "part": "第三部分",
+  "part_name": "有毒液态物质",
+  "name": "八甲基环四硅氧烷",
+  "cas": "556-67-2",
+  "meta": "e",
+  "qty": 5.0,
+  "ref": false
+ },
+ {
+  "no": 125,
+  "part": "第三部分",
+  "part_name": "有毒液态物质",
+  "name": "甲苯-2,4-二异氰酸酯（TDI）",
+  "cas": "584-84-9",
+  "meta": "e",
+  "qty": 5.0,
+  "ref": false
+ },
+ {
+  "no": 126,
+  "part": "第三部分",
+  "part_name": "有毒液态物质",
+  "name": "过氯甲基硫醇",
+  "cas": "594-42-3",
+  "meta": "",
+  "qty": 5.0,
+  "ref": false
+ },
+ {
+  "no": 127,
+  "part": "第三部分",
+  "part_name": "有毒液态物质",
+  "name": "邻氟硝基苯",
+  "cas": "1493-27-2",
+  "meta": "a",
+  "qty": 5.0,
+  "ref": false
+ },
+ {
+  "no": 128,
+  "part": "第三部分",
+  "part_name": "有毒液态物质",
+  "name": "三氧化硫",
+  "cas": "7446-11-9",
+  "meta": "b",
+  "qty": 5.0,
+  "ref": false
+ },
+ {
+  "no": 129,
+  "part": "第三部分",
+  "part_name": "有毒液态物质",
+  "name": "发烟硫酸",
+  "cas": "8014-95-7",
+  "meta": "a, b, c",
+  "qty": 5.0,
+  "ref": false
+ },
+ {
+  "no": 130,
+  "part": "第三部分",
+  "part_name": "有毒液态物质",
+  "name": "四氯化硅",
+  "cas": "10026-04-7",
+  "meta": "a/氯化氢",
+  "qty": 5.0,
+  "ref": false
+ },
+ {
+  "no": 131,
+  "part": "第三部分",
+  "part_name": "有毒液态物质",
+  "name": "十二烷基苯磺酸",
+  "cas": "27176-87-0",
+  "meta": "d",
+  "qty": 5.0,
+  "ref": false
+ },
+ {
+  "no": 132,
+  "part": "第三部分",
+  "part_name": "有毒液态物质",
+  "name": "四氯化碳",
+  "cas": "56-23-5",
+  "meta": "c",
+  "qty": 7.5,
+  "ref": false
+ },
+ {
+  "no": 133,
+  "part": "第三部分",
+  "part_name": "有毒液态物质",
+  "name": "1,1-甲基肼",
+  "cas": "57-14-7",
+  "meta": "",
+  "qty": 7.5,
+  "ref": false
+ },
+ {
+  "no": 134,
+  "part": "第三部分",
+  "part_name": "有毒液态物质",
+  "name": "甲基肼",
+  "cas": "60-34-4",
+  "meta": "e",
+  "qty": 7.5,
+  "ref": false
+ },
+ {
+  "no": 135,
+  "part": "第三部分",
+  "part_name": "有毒液态物质",
+  "name": "三甲基氯硅烷",
+  "cas": "75-77-4",
+  "meta": "d/氯化氢",
+  "qty": 7.5,
+  "ref": false
+ },
+ {
+  "no": 136,
+  "part": "第三部分",
+  "part_name": "有毒液态物质",
+  "name": "2-甲基苯胺",
+  "cas": "95-53-4",
+  "meta": "",
+  "qty": 7.5,
+  "ref": false
+ },
+ {
+  "no": 137,
+  "part": "第三部分",
+  "part_name": "有毒液态物质",
+  "name": "氯乙酸甲酯",
+  "cas": "96-34-4",
+  "meta": "a",
+  "qty": 7.5,
+  "ref": false
+ },
+ {
+  "no": 138,
+  "part": "第三部分",
+  "part_name": "有毒液态物质",
+  "name": "1,2-二氯乙烷",
+  "cas": "107-06-2",
+  "meta": "e",
+  "qty": 7.5,
+  "ref": false
+ },
+ {
+  "no": 139,
+  "part": "第三部分",
+  "part_name": "有毒液态物质",
+  "name": "2-丙烯-1-醇",
+  "cas": "107-18-6",
+  "meta": "",
+  "qty": 7.5,
+  "ref": false
+ },
+ {
+  "no": 140,
+  "part": "第三部分",
+  "part_name": "有毒液态物质",
+  "name": "醋酸乙烯",
+  "cas": "108-05-4",
+  "meta": "a",
+  "qty": 7.5,
+  "ref": false
+ },
+ {
+  "no": 141,
+  "part": "第三部分",
+  "part_name": "有毒液态物质",
+  "name": "异丙基氯甲酸酯",
+  "cas": "108-23-6",
+  "meta": "",
+  "qty": 7.5,
+  "ref": false
+ },
+ {
+  "no": 142,
+  "part": "第三部分",
+  "part_name": "有毒液态物质",
+  "name": "哌啶",
+  "cas": "110-89-4",
+  "meta": "",
+  "qty": 7.5,
+  "ref": false
+ },
+ {
+  "no": 143,
+  "part": "第三部分",
+  "part_name": "有毒液态物质",
+  "name": "肼",
+  "cas": "302-01-2",
+  "meta": "",
+  "qty": 7.5,
+  "ref": false
+ },
+ {
+  "no": 144,
+  "part": "第三部分",
+  "part_name": "有毒液态物质",
+  "name": "三氟化硼-二甲醚络合物",
+  "cas": "353-42-4",
+  "meta": "",
+  "qty": 7.5,
+  "ref": false
+ },
+ {
+  "no": 145,
+  "part": "第三部分",
+  "part_name": "有毒液态物质",
+  "name": "盐酸（浓度37%或更高）",
+  "cas": "7647-01-0",
+  "meta": "b",
+  "qty": 7.5,
+  "ref": false
+ },
+ {
+  "no": 146,
+  "part": "第三部分",
+  "part_name": "有毒液态物质",
+  "name": "硝酸",
+  "cas": "7697-37-2",
+  "meta": "a, c",
+  "qty": 7.5,
+  "ref": false
+ },
+ {
+  "no": 147,
+  "part": "第三部分",
+  "part_name": "有毒液态物质",
+  "name": "三氯化磷",
+  "cas": "7719-12-2",
+  "meta": "a, c/氯化氢",
+  "qty": 7.5,
+  "ref": false
+ },
+ {
+  "no": 148,
+  "part": "第三部分",
+  "part_name": "有毒液态物质",
+  "name": "三氯化砷",
+  "cas": "7784-34-1",
+  "meta": "",
+  "qty": 7.5,
+  "ref": false
+ },
+ {
+  "no": 149,
+  "part": "第三部分",
+  "part_name": "有毒液态物质",
+  "name": "乙酸",
+  "cas": "64-19-7",
+  "meta": "a",
+  "qty": 10.0,
+  "ref": false
+ },
+ {
+  "no": 150,
+  "part": "第三部分",
+  "part_name": "有毒液态物质",
+  "name": "丙酮",
+  "cas": "67-64-1",
+  "meta": "c",
+  "qty": 10.0,
+  "ref": false
+ },
+ {
+  "no": 151,
+  "part": "第三部分",
+  "part_name": "有毒液态物质",
+  "name": "三氯甲烷",
+  "cas": "67-66-3",
+  "meta": "c",
+  "qty": 10.0,
+  "ref": false
+ },
+ {
+  "no": 152,
+  "part": "第三部分",
+  "part_name": "有毒液态物质",
+  "name": "苯",
+  "cas": "71-43-2",
+  "meta": "a, b, c",
+  "qty": 10.0,
+  "ref": false
+ },
+ {
+  "no": 153,
+  "part": "第三部分",
+  "part_name": "有毒液态物质",
+  "name": "碘甲烷",
+  "cas": "74-88-4",
+  "meta": "",
+  "qty": 10.0,
+  "ref": false
+ },
+ {
+  "no": 154,
+  "part": "第三部分",
+  "part_name": "有毒液态物质",
+  "name": "乙腈",
+  "cas": "75-05-8",
+  "meta": "e",
+  "qty": 10.0,
+  "ref": false
+ },
+ {
+  "no": 155,
+  "part": "第三部分",
+  "part_name": "有毒液态物质",
+  "name": "乙硫醇",
+  "cas": "75-08-1",
+  "meta": "c",
+  "qty": 10.0,
+  "ref": false
+ },
+ {
+  "no": 156,
+  "part": "第三部分",
+  "part_name": "有毒液态物质",
+  "name": "二氯甲烷",
+  "cas": "75-09-2",
+  "meta": "a",
+  "qty": 10.0,
+  "ref": false
+ },
+ {
+  "no": 157,
+  "part": "第三部分",
+  "part_name": "有毒液态物质",
+  "name": "二硫化碳",
+  "cas": "75-15-0",
+  "meta": "a, c",
+  "qty": 10.0,
+  "ref": false
+ },
+ {
+  "no": 158,
+  "part": "第三部分",
+  "part_name": "有毒液态物质",
+  "name": "二甲基硫醚",
+  "cas": "75-18-3",
+  "meta": "",
+  "qty": 10.0,
+  "ref": false
+ },
+ {
+  "no": 159,
+  "part": "第三部分",
+  "part_name": "有毒液态物质",
+  "name": "丙烯亚胺",
+  "cas": "75-55-8",
+  "meta": "",
+  "qty": 10.0,
+  "ref": false
+ },
+ {
+  "no": 160,
+  "part": "第三部分",
+  "part_name": "有毒液态物质",
+  "name": "环氧丙烷",
+  "cas": "75-56-9",
+  "meta": "e",
+  "qty": 10.0,
+  "ref": false
+ },
+ {
+  "no": 161,
+  "part": "第三部分",
+  "part_name": "有毒液态物质",
+  "name": "异丁腈",
+  "cas": "78-82-0",
+  "meta": "",
+  "qty": 10.0,
+  "ref": false
+ },
+ {
+  "no": 162,
+  "part": "第三部分",
+  "part_name": "有毒液态物质",
+  "name": "三氯乙烯",
+  "cas": "79-01-6",
+  "meta": "a",
+  "qty": 10.0,
+  "ref": false
+ },
+ {
+  "no": 163,
+  "part": "第三部分",
+  "part_name": "有毒液态物质",
+  "name": "邻苯二甲酸二丁酯",
+  "cas": "84-74-2",
+  "meta": "",
+  "qty": 10.0,
+  "ref": false
+ },
+ {
+  "no": 164,
+  "part": "第三部分",
+  "part_name": "有毒液态物质",
+  "name": "1,2-二氯苯",
+  "cas": "95-50-1",
+  "meta": "",
+  "qty": 10.0,
+  "ref": false
+ },
+ {
+  "no": 165,
+  "part": "第三部分",
+  "part_name": "有毒液态物质",
+  "name": "3,4-二氯甲苯",
+  "cas": "95-75-0",
+  "meta": "a",
+  "qty": 10.0,
+  "ref": false
+ },
+ {
+  "no": 166,
+  "part": "第三部分",
+  "part_name": "有毒液态物质",
+  "name": "丙烯酸甲酯",
+  "cas": "96-33-3",
+  "meta": "b",
+  "qty": 10.0,
+  "ref": false
+ },
+ {
+  "no": 167,
+  "part": "第三部分",
+  "part_name": "有毒液态物质",
+  "name": "硝基苯",
+  "cas": "98-95-3",
+  "meta": "a",
+  "qty": 10.0,
+  "ref": false
+ },
+ {
+  "no": 168,
+  "part": "第三部分",
+  "part_name": "有毒液态物质",
+  "name": "乙苯",
+  "cas": "100-41-4",
+  "meta": "a",
+  "qty": 10.0,
+  "ref": false
+ },
+ {
+  "no": 169,
+  "part": "第三部分",
+  "part_name": "有毒液态物质",
+  "name": "苯乙烯",
+  "cas": "100-42-5",
+  "meta": "a, c",
+  "qty": 10.0,
+  "ref": false
+ },
+ {
+  "no": 170,
+  "part": "第三部分",
+  "part_name": "有毒液态物质",
+  "name": "环氧氯丙烷",
+  "cas": "106-89-8",
+  "meta": "c",
+  "qty": 10.0,
+  "ref": false
+ },
+ {
+  "no": 171,
+  "part": "第三部分",
+  "part_name": "有毒液态物质",
+  "name": "丙烯腈",
+  "cas": "107-13-1",
+  "meta": "a, c",
+  "qty": 10.0,
+  "ref": false
+ },
+ {
+  "no": 172,
+  "part": "第三部分",
+  "part_name": "有毒液态物质",
+  "name": "乙二胺",
+  "cas": "107-15-3",
+  "meta": "b",
+  "qty": 10.0,
+  "ref": false
+ },
+ {
+  "no": 173,
+  "part": "第三部分",
+  "part_name": "有毒液态物质",
+  "name": "甲苯",
+  "cas": "108-88-3",
+  "meta": "a, c",
+  "qty": 10.0,
+  "ref": false
+ },
+ {
+  "no": 174,
+  "part": "第三部分",
+  "part_name": "有毒液态物质",
+  "name": "环己胺",
+  "cas": "108-91-8",
+  "meta": "",
+  "qty": 10.0,
+  "ref": false
+ },
+ {
+  "no": 175,
+  "part": "第三部分",
+  "part_name": "有毒液态物质",
+  "name": "环己烷",
+  "cas": "110-82-7",
+  "meta": "e",
+  "qty": 10.0,
+  "ref": false
+ },
+ {
+  "no": 176,
+  "part": "第三部分",
+  "part_name": "有毒液态物质",
+  "name": "反式-丁烯醛",
+  "cas": "123-73-9",
+  "meta": "",
+  "qty": 10.0,
+  "ref": false
+ },
+ {
+  "no": 177,
+  "part": "第三部分",
+  "part_name": "有毒液态物质",
+  "name": "四氯乙烯",
+  "cas": "127-18-4",
+  "meta": "b",
+  "qty": 10.0,
+  "ref": false
+ },
+ {
+  "no": 178,
+  "part": "第三部分",
+  "part_name": "有毒液态物质",
+  "name": "硫氰酸甲酯",
+  "cas": "556-64-9",
+  "meta": "",
+  "qty": 10.0,
+  "ref": false
+ },
+ {
+  "no": 179,
+  "part": "第三部分",
+  "part_name": "有毒液态物质",
+  "name": "二甲苯",
+  "cas": "1330-20-7",
+  "meta": "a, b, c",
+  "qty": 10.0,
+  "ref": false
+ },
+ {
+  "no": 180,
+  "part": "第三部分",
+  "part_name": "有毒液态物质",
+  "name": "氨水（浓度20%或更高）",
+  "cas": "1336-21-6",
+  "meta": "a, c",
+  "qty": 10.0,
+  "ref": false
+ },
+ {
+  "no": 181,
+  "part": "第三部分",
+  "part_name": "有毒液态物质",
+  "name": "丁烯醛",
+  "cas": "4170-30-3",
+  "meta": "",
+  "qty": 10.0,
+  "ref": false
+ },
+ {
+  "no": 182,
+  "part": "第三部分",
+  "part_name": "有毒液态物质",
+  "name": "磷酸",
+  "cas": "7664-38-2",
+  "meta": "b, d",
+  "qty": 10.0,
+  "ref": false
+ },
+ {
+  "no": 183,
+  "part": "第三部分",
+  "part_name": "有毒液态物质",
+  "name": "硫酸",
+  "cas": "7664-93-9",
+  "meta": "a, b, c",
+  "qty": 10.0,
+  "ref": false
+ },
+ {
+  "no": 184,
+  "part": "第四部分",
+  "part_name": "易燃液态物质",
+  "name": "N,N-二甲基甲酰胺",
+  "cas": "68-12-2",
+  "meta": "e",
+  "qty": 5.0,
+  "ref": false
+ },
+ {
+  "no": 185,
+  "part": "第四部分",
+  "part_name": "易燃液态物质",
+  "name": "2-氯丙烷",
+  "cas": "75-29-6",
+  "meta": "",
+  "qty": 5.0,
+  "ref": false
+ },
+ {
+  "no": 186,
+  "part": "第四部分",
+  "part_name": "易燃液态物质",
+  "name": "异丙胺",
+  "cas": "75-31-0",
+  "meta": "e",
+  "qty": 5.0,
+  "ref": false
+ },
+ {
+  "no": 187,
+  "part": "第四部分",
+  "part_name": "易燃液态物质",
+  "name": "1,1-二氯乙烯",
+  "cas": "75-35-4",
+  "meta": "",
+  "qty": 5.0,
+  "ref": false
+ },
+ {
+  "no": 188,
+  "part": "第四部分",
+  "part_name": "易燃液态物质",
+  "name": "2-硝基甲苯",
+  "cas": "88-72-2",
+  "meta": "b",
+  "qty": 5.0,
+  "ref": false
+ },
+ {
+  "no": 189,
+  "part": "第四部分",
+  "part_name": "易燃液态物质",
+  "name": "三氯丙烷",
+  "cas": "96-18-4",
+  "meta": "b",
+  "qty": 5.0,
+  "ref": false
+ },
+ {
+  "no": 190,
+  "part": "第四部分",
+  "part_name": "易燃液态物质",
+  "name": "呋喃甲醛",
+  "cas": "98-01-1",
+  "meta": "b",
+  "qty": 5.0,
+  "ref": false
+ },
+ {
+  "no": 191,
+  "part": "第四部分",
+  "part_name": "易燃液态物质",
+  "name": "苯甲酰氯",
+  "cas": "98-88-4",
+  "meta": "b",
+  "qty": 5.0,
+  "ref": false
+ },
+ {
+  "no": 192,
+  "part": "第四部分",
+  "part_name": "易燃液态物质",
+  "name": "3-氯丙烯",
+  "cas": "107-05-1",
+  "meta": "",
+  "qty": 5.0,
+  "ref": false
+ },
+ {
+  "no": 193,
+  "part": "第四部分",
+  "part_name": "易燃液态物质",
+  "name": "2-氯-1,3-丁二烯",
+  "cas": "126-99-8",
+  "meta": "",
+  "qty": 5.0,
+  "ref": false
+ },
+ {
+  "no": 194,
+  "part": "第四部分",
+  "part_name": "易燃液态物质",
+  "name": "二烯丙基二硫",
+  "cas": "539-86-6",
+  "meta": "e",
+  "qty": 5.0,
+  "ref": false
+ },
+ {
+  "no": 195,
+  "part": "第四部分",
+  "part_name": "易燃液态物质",
+  "name": "2-氯丙烯",
+  "cas": "557-98-2",
+  "meta": "",
+  "qty": 5.0,
+  "ref": false
+ },
+ {
+  "no": 196,
+  "part": "第四部分",
+  "part_name": "易燃液态物质",
+  "name": "1-氯丙烯",
+  "cas": "590-21-6",
+  "meta": "",
+  "qty": 5.0,
+  "ref": false
+ },
+ {
+  "no": 197,
+  "part": "第四部分",
+  "part_name": "易燃液态物质",
+  "name": "亚硫酰氯",
+  "cas": "7719-09-7",
+  "meta": "b",
+  "qty": 5.0,
+  "ref": false
+ },
+ {
+  "no": 198,
+  "part": "第四部分",
+  "part_name": "易燃液态物质",
+  "name": "三氯硅烷",
+  "cas": "10025-78-2",
+  "meta": "e/氯化氢",
+  "qty": 5.0,
+  "ref": false
+ },
+ {
+  "no": 199,
+  "part": "第四部分",
+  "part_name": "易燃液态物质",
+  "name": "乙醚",
+  "cas": "60-29-7",
+  "meta": "e",
+  "qty": 10.0,
+  "ref": false
+ },
+ {
+  "no": 200,
+  "part": "第四部分",
+  "part_name": "易燃液态物质",
+  "name": "甲酸",
+  "cas": "64-18-6",
+  "meta": "b/d",
+  "qty": 10.0,
+  "ref": false
+ },
+ {
+  "no": 201,
+  "part": "第四部分",
+  "part_name": "易燃液态物质",
+  "name": "甲醇",
+  "cas": "67-56-1",
+  "meta": "a, c",
+  "qty": 10.0,
+  "ref": false
+ },
+ {
+  "no": 202,
+  "part": "第四部分",
+  "part_name": "易燃液态物质",
+  "name": "异丙醇",
+  "cas": "67-63-0",
+  "meta": "e",
+  "qty": 10.0,
+  "ref": false
+ },
+ {
+  "no": 203,
+  "part": "第四部分",
+  "part_name": "易燃液态物质",
+  "name": "丁醇",
+  "cas": "71-36-3",
+  "meta": "a",
+  "qty": 10.0,
+  "ref": false
+ },
+ {
+  "no": 204,
+  "part": "第四部分",
+  "part_name": "易燃液态物质",
+  "name": "乙醛",
+  "cas": "75-07-0",
+  "meta": "e",
+  "qty": 10.0,
+  "ref": false
+ },
+ {
+  "no": 205,
+  "part": "第四部分",
+  "part_name": "易燃液态物质",
+  "name": "2-氨基异丁烷",
+  "cas": "75-64-9",
+  "meta": "",
+  "qty": 10.0,
+  "ref": false
+ },
+ {
+  "no": 206,
+  "part": "第四部分",
+  "part_name": "易燃液态物质",
+  "name": "四甲基硅烷",
+  "cas": "75-76-3",
+  "meta": "",
+  "qty": 10.0,
+  "ref": false
+ },
+ {
+  "no": 207,
+  "part": "第四部分",
+  "part_name": "易燃液态物质",
+  "name": "2-甲基丁烷",
+  "cas": "78-78-4",
+  "meta": "",
+  "qty": 10.0,
+  "ref": false
+ },
+ {
+  "no": 208,
+  "part": "第四部分",
+  "part_name": "易燃液态物质",
+  "name": "2-甲基1,3-丁二烯",
+  "cas": "78-79-5",
+  "meta": "",
+  "qty": 10.0,
+  "ref": false
+ },
+ {
+  "no": 209,
+  "part": "第四部分",
+  "part_name": "易燃液态物质",
+  "name": "2-甲基丙醛",
+  "cas": "78-84-2",
+  "meta": "b",
+  "qty": 10.0,
+  "ref": false
+ },
+ {
+  "no": 210,
+  "part": "第四部分",
+  "part_name": "易燃液态物质",
+  "name": "丁酮",
+  "cas": "78-93-3",
+  "meta": "a",
+  "qty": 10.0,
+  "ref": false
+ },
+ {
+  "no": 211,
+  "part": "第四部分",
+  "part_name": "易燃液态物质",
+  "name": "乙酸甲酯",
+  "cas": "79-20-9",
+  "meta": "b",
+  "qty": 10.0,
+  "ref": false
+ },
+ {
+  "no": 212,
+  "part": "第四部分",
+  "part_name": "易燃液态物质",
+  "name": "甲基丙烯酸甲酯",
+  "cas": "80-62-6",
+  "meta": "",
+  "qty": 10.0,
+  "ref": false
+ },
+ {
+  "no": 213,
+  "part": "第四部分",
+  "part_name": "易燃液态物质",
+  "name": "苯甲酸乙酯",
+  "cas": "93-89-0",
+  "meta": "c",
+  "qty": 10.0,
+  "ref": false
+ },
+ {
+  "no": 214,
+  "part": "第四部分",
+  "part_name": "易燃液态物质",
+  "name": "1,2-二甲苯",
+  "cas": "95-47-6",
+  "meta": "b",
+  "qty": 10.0,
+  "ref": false
+ },
+ {
+  "no": 215,
+  "part": "第四部分",
+  "part_name": "易燃液态物质",
+  "name": "苯甲醛",
+  "cas": "100-52-7",
+  "meta": "a",
+  "qty": 10.0,
+  "ref": false
+ },
+ {
+  "no": 216,
+  "part": "第四部分",
+  "part_name": "易燃液态物质",
+  "name": "甲基苯胺",
+  "cas": "100-61-8",
+  "meta": "b, d",
+  "qty": 10.0,
+  "ref": false
+ },
+ {
+  "no": 217,
+  "part": "第四部分",
+  "part_name": "易燃液态物质",
+  "name": "异辛醇",
+  "cas": "104-76-7",
+  "meta": "b",
+  "qty": 10.0,
+  "ref": false
+ },
+ {
+  "no": 218,
+  "part": "第四部分",
+  "part_name": "易燃液态物质",
+  "name": "1,4-二甲苯",
+  "cas": "106-42-3",
+  "meta": "b,e",
+  "qty": 10.0,
+  "ref": false
+ },
+ {
+  "no": 219,
+  "part": "第四部分",
+  "part_name": "易燃液态物质",
+  "name": "甲酸甲酯",
+  "cas": "107-31-3",
+  "meta": "",
+  "qty": 10.0,
+  "ref": false
+ },
+ {
+  "no": 220,
+  "part": "第四部分",
+  "part_name": "易燃液态物质",
+  "name": "醋酸酐",
+  "cas": "108-24-7",
+  "meta": "b",
+  "qty": 10.0,
+  "ref": false
+ },
+ {
+  "no": 221,
+  "part": "第四部分",
+  "part_name": "易燃液态物质",
+  "name": "1,3-二甲苯",
+  "cas": "108-38-3",
+  "meta": "a",
+  "qty": 10.0,
+  "ref": false
+ },
+ {
+  "no": 222,
+  "part": "第四部分",
+  "part_name": "易燃液态物质",
+  "name": "环己酮",
+  "cas": "108-94-1",
+  "meta": "b",
+  "qty": 10.0,
+  "ref": false
+ },
+ {
+  "no": 223,
+  "part": "第四部分",
+  "part_name": "易燃液态物质",
+  "name": "戊烷",
+  "cas": "109-66-0",
+  "meta": "b",
+  "qty": 10.0,
+  "ref": false
+ },
+ {
+  "no": 224,
+  "part": "第四部分",
+  "part_name": "易燃液态物质",
+  "name": "1-戊烯",
+  "cas": "109-67-1",
+  "meta": "",
+  "qty": 10.0,
+  "ref": false
+ },
+ {
+  "no": 225,
+  "part": "第四部分",
+  "part_name": "易燃液态物质",
+  "name": "甲缩醛",
+  "cas": "109-87-5",
+  "meta": "a",
+  "qty": 10.0,
+  "ref": false
+ },
+ {
+  "no": 226,
+  "part": "第四部分",
+  "part_name": "易燃液态物质",
+  "name": "乙烯基乙醚",
+  "cas": "109-92-2",
+  "meta": "",
+  "qty": 10.0,
+  "ref": false
+ },
+ {
+  "no": 227,
+  "part": "第四部分",
+  "part_name": "易燃液态物质",
+  "name": "亚硝酸乙酯",
+  "cas": "109-95-5",
+  "meta": "a",
+  "qty": 10.0,
+  "ref": false
+ },
+ {
+  "no": 228,
+  "part": "第四部分",
+  "part_name": "易燃液态物质",
+  "name": "正己烷",
+  "cas": "110-54-3",
+  "meta": "e",
+  "qty": 10.0,
+  "ref": false
+ },
+ {
+  "no": 229,
+  "part": "第四部分",
+  "part_name": "易燃液态物质",
+  "name": "2,2-二羟基二乙胺",
+  "cas": "111-42-2",
+  "meta": "b",
+  "qty": 10.0,
+  "ref": false
+ },
+ {
+  "no": 230,
+  "part": "第四部分",
+  "part_name": "易燃液态物质",
+  "name": "正辛醇",
+  "cas": "111-87-5",
+  "meta": "b",
+  "qty": 10.0,
+  "ref": false
+ },
+ {
+  "no": 231,
+  "part": "第四部分",
+  "part_name": "易燃液态物质",
+  "name": "邻苯二甲酸二辛酯",
+  "cas": "117-84-0",
+  "meta": "b",
+  "qty": 10.0,
+  "ref": false
+ },
+ {
+  "no": 232,
+  "part": "第四部分",
+  "part_name": "易燃液态物质",
+  "name": "2,6-二氯甲苯",
+  "cas": "118-69-4",
+  "meta": "e",
+  "qty": 10.0,
+  "ref": false
+ },
+ {
+  "no": 233,
+  "part": "第四部分",
+  "part_name": "易燃液态物质",
+  "name": "丙烯酸丁酯",
+  "cas": "141-32-2",
+  "meta": "a, b",
+  "qty": 10.0,
+  "ref": false
+ },
+ {
+  "no": 234,
+  "part": "第四部分",
+  "part_name": "易燃液态物质",
+  "name": "乙酸乙酯",
+  "cas": "141-78-6",
+  "meta": "e",
+  "qty": 10.0,
+  "ref": false
+ },
+ {
+  "no": 235,
+  "part": "第四部分",
+  "part_name": "易燃液态物质",
+  "name": "1,3-戊二烯",
+  "cas": "504-60-9",
+  "meta": "e",
+  "qty": 10.0,
+  "ref": false
+ },
+ {
+  "no": 236,
+  "part": "第四部分",
+  "part_name": "易燃液态物质",
+  "name": "3-甲基-1-丁烯",
+  "cas": "563-45-1",
+  "meta": "",
+  "qty": 10.0,
+  "ref": false
+ },
+ {
+  "no": 237,
+  "part": "第四部分",
+  "part_name": "易燃液态物质",
+  "name": "2-甲基-1-丁烯",
+  "cas": "563-46-2",
+  "meta": "",
+  "qty": 10.0,
+  "ref": false
+ },
+ {
+  "no": 238,
+  "part": "第四部分",
+  "part_name": "易燃液态物质",
+  "name": "顺式-2-戊烯",
+  "cas": "627-20-3",
+  "meta": "",
+  "qty": 10.0,
+  "ref": false
+ },
+ {
+  "no": 239,
+  "part": "第四部分",
+  "part_name": "易燃液态物质",
+  "name": "反式-2-戊烯",
+  "cas": "646-04-8",
+  "meta": "",
+  "qty": 10.0,
+  "ref": false
+ },
+ {
+  "no": 240,
+  "part": "第四部分",
+  "part_name": "易燃液态物质",
+  "name": "二乙烯酮",
+  "cas": "674-82-8",
+  "meta": "d",
+  "qty": 10.0,
+  "ref": false
+ },
+ {
+  "no": 241,
+  "part": "第四部分",
+  "part_name": "易燃液态物质",
+  "name": "甲基萘",
+  "cas": "1321-94-4",
+  "meta": "b",
+  "qty": 10.0,
+  "ref": false
+ },
+ {
+  "no": 242,
+  "part": "第四部分",
+  "part_name": "易燃液态物质",
+  "name": "甲基叔丁基醚",
+  "cas": "1634-04-4",
+  "meta": "b",
+  "qty": 10.0,
+  "ref": false
+ },
+ {
+  "no": 243,
+  "part": "第四部分",
+  "part_name": "易燃液态物质",
+  "name": "石油醚",
+  "cas": "8032-32-4",
+  "meta": "a",
+  "qty": 10.0,
+  "ref": false
+ },
+ {
+  "no": 244,
+  "part": "第四部分",
+  "part_name": "易燃液态物质",
+  "name": "乙醇",
+  "cas": "64-17-5",
+  "meta": "a",
+  "qty": 500.0,
+  "ref": true
+ },
+ {
+  "no": 245,
+  "part": "第五部分",
+  "part_name": "其他有毒物质",
+  "name": "氰化钠",
+  "cas": "143-33-9",
+  "meta": "氰化氢",
+  "qty": 0.25,
+  "ref": false
+ },
+ {
+  "no": 246,
+  "part": "第五部分",
+  "part_name": "其他有毒物质",
+  "name": "氰化钾",
+  "cas": "151-50-8",
+  "meta": "氰化氢",
+  "qty": 0.25,
+  "ref": false
+ },
+ {
+  "no": 247,
+  "part": "第五部分",
+  "part_name": "其他有毒物质",
+  "name": "五氧化二砷",
+  "cas": "1303-28-2",
+  "meta": "",
+  "qty": 0.25,
+  "ref": false
+ },
+ {
+  "no": 248,
+  "part": "第五部分",
+  "part_name": "其他有毒物质",
+  "name": "氧化镉",
+  "cas": "1306-19-0",
+  "meta": "b",
+  "qty": 0.25,
+  "ref": false
+ },
+ {
+  "no": 249,
+  "part": "第五部分",
+  "part_name": "其他有毒物质",
+  "name": "三氧化二砷",
+  "cas": "1327-53-3",
+  "meta": "b",
+  "qty": 0.25,
+  "ref": false
+ },
+ {
+  "no": 250,
+  "part": "第五部分",
+  "part_name": "其他有毒物质",
+  "name": "碳酸镍",
+  "cas": "3333-67-3",
+  "meta": "",
+  "qty": 0.25,
+  "ref": false
+ },
+ {
+  "no": 251,
+  "part": "第五部分",
+  "part_name": "其他有毒物质",
+  "name": "砷",
+  "cas": "7440-38-2",
+  "meta": "a, b, c, d",
+  "qty": 0.25,
+  "ref": false
+ },
+ {
+  "no": 252,
+  "part": "第五部分",
+  "part_name": "其他有毒物质",
+  "name": "氯化镍",
+  "cas": "7718-54-9",
+  "meta": "",
+  "qty": 0.25,
+  "ref": false
+ },
+ {
+  "no": 253,
+  "part": "第五部分",
+  "part_name": "其他有毒物质",
+  "name": "铬酸",
+  "cas": "7738-94-5",
+  "meta": "",
+  "qty": 0.25,
+  "ref": false
+ },
+ {
+  "no": 254,
+  "part": "第五部分",
+  "part_name": "其他有毒物质",
+  "name": "铬酸钠",
+  "cas": "7775-11-3",
+  "meta": "e",
+  "qty": 0.25,
+  "ref": false
+ },
+ {
+  "no": 255,
+  "part": "第五部分",
+  "part_name": "其他有毒物质",
+  "name": "砷酸氢二钠",
+  "cas": "7778-43-0",
+  "meta": "",
+  "qty": 0.25,
+  "ref": false
+ },
+ {
+  "no": 256,
+  "part": "第五部分",
+  "part_name": "其他有毒物质",
+  "name": "硫酸镍",
+  "cas": "7786-81-4",
+  "meta": "c",
+  "qty": 0.25,
+  "ref": false
+ },
+ {
+  "no": 257,
+  "part": "第五部分",
+  "part_name": "其他有毒物质",
+  "name": "铬酸钾",
+  "cas": "7789-00-6",
+  "meta": "",
+  "qty": 0.25,
+  "ref": false
+ },
+ {
+  "no": 258,
+  "part": "第五部分",
+  "part_name": "其他有毒物质",
+  "name": "七水合砷酸氢二钠",
+  "cas": "10048-95-0",
+  "meta": "",
+  "qty": 0.25,
+  "ref": false
+ },
+ {
+  "no": 259,
+  "part": "第五部分",
+  "part_name": "其他有毒物质",
+  "name": "氯化镉",
+  "cas": "10108-64-2",
+  "meta": "",
+  "qty": 0.25,
+  "ref": false
+ },
+ {
+  "no": 260,
+  "part": "第五部分",
+  "part_name": "其他有毒物质",
+  "name": "硫酸镉",
+  "cas": "10124-36-4",
+  "meta": "c",
+  "qty": 0.25,
+  "ref": false
+ },
+ {
+  "no": 261,
+  "part": "第五部分",
+  "part_name": "其他有毒物质",
+  "name": "硫酸镍铵",
+  "cas": "15699-18-0",
+  "meta": "",
+  "qty": 0.25,
+  "ref": false
+ },
+ {
+  "no": 262,
+  "part": "第五部分",
+  "part_name": "其他有毒物质",
+  "name": "四氧化锇",
+  "cas": "20816-12-0",
+  "meta": "",
+  "qty": 0.25,
+  "ref": false
+ },
+ {
+  "no": 263,
+  "part": "第五部分",
+  "part_name": "其他有毒物质",
+  "name": "乙酰甲胺磷",
+  "cas": "30560-19-1",
+  "meta": "d",
+  "qty": 0.25,
+  "ref": false
+ },
+ {
+  "no": 264,
+  "part": "第五部分",
+  "part_name": "其他有毒物质",
+  "name": "五氯硝基苯",
+  "cas": "82-68-8",
+  "meta": "",
+  "qty": 0.5,
+  "ref": false
+ },
+ {
+  "no": 265,
+  "part": "第五部分",
+  "part_name": "其他有毒物质",
+  "name": "联苯胺",
+  "cas": "92-87-5",
+  "meta": "",
+  "qty": 0.5,
+  "ref": false
+ },
+ {
+  "no": 266,
+  "part": "第五部分",
+  "part_name": "其他有毒物质",
+  "name": "1,3-二硝基苯",
+  "cas": "99-65-0",
+  "meta": "",
+  "qty": 0.5,
+  "ref": false
+ },
+ {
+  "no": 267,
+  "part": "第五部分",
+  "part_name": "其他有毒物质",
+  "name": "1,2-二硝基苯",
+  "cas": "528-29-0",
+  "meta": "a",
+  "qty": 0.5,
+  "ref": false
+ },
+ {
+  "no": 268,
+  "part": "第五部分",
+  "part_name": "其他有毒物质",
+  "name": "二苯基亚甲基二异氰酸酯（MDI）",
+  "cas": "26447-40-5",
+  "meta": "e",
+  "qty": 0.5,
+  "ref": false
+ },
+ {
+  "no": 269,
+  "part": "第五部分",
+  "part_name": "其他有毒物质",
+  "name": "乐果",
+  "cas": "60-51-5",
+  "meta": "a",
+  "qty": 1.0,
+  "ref": false
+ },
+ {
+  "no": 270,
+  "part": "第五部分",
+  "part_name": "其他有毒物质",
+  "name": "4-壬基苯酚",
+  "cas": "104-40-5",
+  "meta": "",
+  "qty": 1.0,
+  "ref": false
+ },
+ {
+  "no": 271,
+  "part": "第五部分",
+  "part_name": "其他有毒物质",
+  "name": "对苯醌",
+  "cas": "106-51-4",
+  "meta": "a",
+  "qty": 1.0,
+  "ref": false
+ },
+ {
+  "no": 272,
+  "part": "第五部分",
+  "part_name": "其他有毒物质",
+  "name": "六氯苯",
+  "cas": "118-74-1",
+  "meta": "",
+  "qty": 1.0,
+  "ref": false
+ },
+ {
+  "no": 273,
+  "part": "第五部分",
+  "part_name": "其他有毒物质",
+  "name": "壬基酚",
+  "cas": "25154-52-3",
+  "meta": "",
+  "qty": 1.0,
+  "ref": false
+ },
+ {
+  "no": 274,
+  "part": "第五部分",
+  "part_name": "其他有毒物质",
+  "name": "多聚甲醛",
+  "cas": "30525-89-4",
+  "meta": "a",
+  "qty": 1.0,
+  "ref": false
+ },
+ {
+  "no": 275,
+  "part": "第五部分",
+  "part_name": "其他有毒物质",
+  "name": "对壬基苯酚（混有异构体）",
+  "cas": "84852-15-3",
+  "meta": "",
+  "qty": 1.0,
+  "ref": false
+ },
+ {
+  "no": 276,
+  "part": "第五部分",
+  "part_name": "其他有毒物质",
+  "name": "联苯",
+  "cas": "92-52-4",
+  "meta": "b",
+  "qty": 2.5,
+  "ref": false
+ },
+ {
+  "no": 277,
+  "part": "第五部分",
+  "part_name": "其他有毒物质",
+  "name": "氰酸钾",
+  "cas": "590-28-3",
+  "meta": "e",
+  "qty": 2.5,
+  "ref": false
+ },
+ {
+  "no": 278,
+  "part": "第五部分",
+  "part_name": "其他有毒物质",
+  "name": "多氯联苯",
+  "cas": "1336-36-3",
+  "meta": "d",
+  "qty": 2.5,
+  "ref": false
+ },
+ {
+  "no": 279,
+  "part": "第五部分",
+  "part_name": "其他有毒物质",
+  "name": "氯氰菊酯",
+  "cas": "52315-07-8",
+  "meta": "a",
+  "qty": 2.5,
+  "ref": false
+ },
+ {
+  "no": 280,
+  "part": "第五部分",
+  "part_name": "其他有毒物质",
+  "name": "氯乙酸",
+  "cas": "79-11-8",
+  "meta": "d",
+  "qty": 5.0,
+  "ref": false
+ },
+ {
+  "no": 281,
+  "part": "第五部分",
+  "part_name": "其他有毒物质",
+  "name": "5-叔丁基-2,4,6-三硝基间二甲苯",
+  "cas": "81-15-2",
+  "meta": "",
+  "qty": 5.0,
+  "ref": false
+ },
+ {
+  "no": 282,
+  "part": "第五部分",
+  "part_name": "其他有毒物质",
+  "name": "三氯异氰尿酸",
+  "cas": "87-90-1",
+  "meta": "d",
+  "qty": 5.0,
+  "ref": false
+ },
+ {
+  "no": 283,
+  "part": "第五部分",
+  "part_name": "其他有毒物质",
+  "name": "萘",
+  "cas": "91-20-3",
+  "meta": "a",
+  "qty": 5.0,
+  "ref": false
+ },
+ {
+  "no": 284,
+  "part": "第五部分",
+  "part_name": "其他有毒物质",
+  "name": "1,2,4,5-四氯代苯",
+  "cas": "95-94-3",
+  "meta": "",
+  "qty": 5.0,
+  "ref": false
+ },
+ {
+  "no": 285,
+  "part": "第五部分",
+  "part_name": "其他有毒物质",
+  "name": "1-氯-2,4-二硝基苯",
+  "cas": "97-00-7",
+  "meta": "",
+  "qty": 5.0,
+  "ref": false
+ },
+ {
+  "no": 286,
+  "part": "第五部分",
+  "part_name": "其他有毒物质",
+  "name": "2,6-二氯-4-硝基苯胺",
+  "cas": "99-30-9",
+  "meta": "",
+  "qty": 5.0,
+  "ref": false
+ },
+ {
+  "no": 287,
+  "part": "第五部分",
+  "part_name": "其他有毒物质",
+  "name": "对硝基氯苯",
+  "cas": "100-00-5",
+  "meta": "b",
+  "qty": 5.0,
+  "ref": false
+ },
+ {
+  "no": 288,
+  "part": "第五部分",
+  "part_name": "其他有毒物质",
+  "name": "4-硝基苯胺",
+  "cas": "100-01-6",
+  "meta": "",
+  "qty": 5.0,
+  "ref": false
+ },
+ {
+  "no": 289,
+  "part": "第五部分",
+  "part_name": "其他有毒物质",
+  "name": "己内酰胺",
+  "cas": "105-60-2",
+  "meta": "e",
+  "qty": 5.0,
+  "ref": false
+ },
+ {
+  "no": 290,
+  "part": "第五部分",
+  "part_name": "其他有毒物质",
+  "name": "苯酚",
+  "cas": "108-95-2",
+  "meta": "a, b, c, d",
+  "qty": 5.0,
+  "ref": false
+ },
+ {
+  "no": 291,
+  "part": "第五部分",
+  "part_name": "其他有毒物质",
+  "name": "2,4,6-三硝基甲苯",
+  "cas": "118-96-7",
+  "meta": "",
+  "qty": 5.0,
+  "ref": false
+ },
+ {
+  "no": 292,
+  "part": "第五部分",
+  "part_name": "其他有毒物质",
+  "name": "2,4-二氯苯酚",
+  "cas": "120-83-2",
+  "meta": "",
+  "qty": 5.0,
+  "ref": false
+ },
+ {
+  "no": 293,
+  "part": "第五部分",
+  "part_name": "其他有毒物质",
+  "name": "2,4-二硝基甲苯",
+  "cas": "121-14-2",
+  "meta": "",
+  "qty": 5.0,
+  "ref": false
+ },
+ {
+  "no": 294,
+  "part": "第五部分",
+  "part_name": "其他有毒物质",
+  "name": "2,4,6-三溴苯胺",
+  "cas": "147-82-0",
+  "meta": "",
+  "qty": 5.0,
+  "ref": false
+ },
+ {
+  "no": 295,
+  "part": "第五部分",
+  "part_name": "其他有毒物质",
+  "name": "二氯异腈尿酸钠",
+  "cas": "2893-78-9",
+  "meta": "e",
+  "qty": 5.0,
+  "ref": false
+ },
+ {
+  "no": 296,
+  "part": "第五部分",
+  "part_name": "其他有毒物质",
+  "name": "6-氯-2,4-二硝基苯胺",
+  "cas": "3531-19-9",
+  "meta": "a",
+  "qty": 5.0,
+  "ref": false
+ },
+ {
+  "no": 297,
+  "part": "第五部分",
+  "part_name": "其他有毒物质",
+  "name": "次氯酸钠",
+  "cas": "7681-52-9",
+  "meta": "b",
+  "qty": 5.0,
+  "ref": false
+ },
+ {
+  "no": 298,
+  "part": "第五部分",
+  "part_name": "其他有毒物质",
+  "name": "高氯酸铵",
+  "cas": "7790-98-9",
+  "meta": "e",
+  "qty": 5.0,
+  "ref": false
+ },
+ {
+  "no": 299,
+  "part": "第五部分",
+  "part_name": "其他有毒物质",
+  "name": "白磷",
+  "cas": "12185-10-3",
+  "meta": "a",
+  "qty": 5.0,
+  "ref": false
+ },
+ {
+  "no": 300,
+  "part": "第五部分",
+  "part_name": "其他有毒物质",
+  "name": "氟硅酸",
+  "cas": "16961-83-4",
+  "meta": "b",
+  "qty": 5.0,
+  "ref": false
+ },
+ {
+  "no": 301,
+  "part": "第五部分",
+  "part_name": "其他有毒物质",
+  "name": "1,4-二氯苯",
+  "cas": "106-46-7",
+  "meta": "",
+  "qty": 10.0,
+  "ref": false
+ },
+ {
+  "no": 302,
+  "part": "第五部分",
+  "part_name": "其他有毒物质",
+  "name": "三聚氯氰",
+  "cas": "108-77-0",
+  "meta": "b",
+  "qty": 10.0,
+  "ref": false
+ },
+ {
+  "no": 303,
+  "part": "第五部分",
+  "part_name": "其他有毒物质",
+  "name": "蒽",
+  "cas": "120-12-7",
+  "meta": "b",
+  "qty": 10.0,
+  "ref": false
+ },
+ {
+  "no": 304,
+  "part": "第五部分",
+  "part_name": "其他有毒物质",
+  "name": "五氧化二磷",
+  "cas": "1314-56-3",
+  "meta": "e",
+  "qty": 10.0,
+  "ref": false
+ },
+ {
+  "no": 305,
+  "part": "第五部分",
+  "part_name": "其他有毒物质",
+  "name": "硫酸铵",
+  "cas": "7783-20-2",
+  "meta": "e",
+  "qty": 10.0,
+  "ref": false
+ },
+ {
+  "no": 306,
+  "part": "第五部分",
+  "part_name": "其他有毒物质",
+  "name": "硝基氯苯",
+  "cas": "25167-93-5",
+  "meta": "b",
+  "qty": 10.0,
+  "ref": false
+ },
+ {
+  "no": 307,
+  "part": "第五部分",
+  "part_name": "其他有毒物质",
+  "name": "硫",
+  "cas": "63705-05-5",
+  "meta": "b, e",
+  "qty": 10.0,
+  "ref": false
+ },
+ {
+  "no": 308,
+  "part": "第五部分",
+  "part_name": "其他有毒物质",
+  "name": "硝酸铵",
+  "cas": "6484-52-2",
+  "meta": "a",
+  "qty": 50.0,
+  "ref": true
+ },
+ {
+  "no": 309,
+  "part": "第五部分",
+  "part_name": "其他有毒物质",
+  "name": "氯酸钾",
+  "cas": "3811-04-9",
+  "meta": "e",
+  "qty": 100.0,
+  "ref": true
+ },
+ {
+  "no": 310,
+  "part": "第五部分",
+  "part_name": "其他有毒物质",
+  "name": "氯酸钠",
+  "cas": "7775-09-9",
+  "meta": "e",
+  "qty": 100.0,
+  "ref": true
+ },
+ {
+  "no": 311,
+  "part": "第六部分",
+  "part_name": "遇水生成有毒气体的物质",
+  "name": "磷化钙",
+  "cas": "1305-99-3",
+  "meta": "磷化氢",
+  "qty": 2.5,
+  "ref": false
+ },
+ {
+  "no": 312,
+  "part": "第六部分",
+  "part_name": "遇水生成有毒气体的物质",
+  "name": "五硫化二磷",
+  "cas": "1314-80-3",
+  "meta": "d/硫化氢",
+  "qty": 2.5,
+  "ref": false
+ },
+ {
+  "no": 313,
+  "part": "第六部分",
+  "part_name": "遇水生成有毒气体的物质",
+  "name": "亚硝基硫酸",
+  "cas": "7782-78-7",
+  "meta": "二氧化氮",
+  "qty": 2.5,
+  "ref": false
+ },
+ {
+  "no": 314,
+  "part": "第六部分",
+  "part_name": "遇水生成有毒气体的物质",
+  "name": "五氟化碘",
+  "cas": "7783-66-6",
+  "meta": "氟化氢",
+  "qty": 2.5,
+  "ref": false
+ },
+ {
+  "no": 315,
+  "part": "第六部分",
+  "part_name": "遇水生成有毒气体的物质",
+  "name": "五氟化锑",
+  "cas": "7783-70-2",
+  "meta": "氟化氢",
+  "qty": 2.5,
+  "ref": false
+ },
+ {
+  "no": 316,
+  "part": "第六部分",
+  "part_name": "遇水生成有毒气体的物质",
+  "name": "六氟化铀",
+  "cas": "7783-81-5",
+  "meta": "氟化氢",
+  "qty": 2.5,
+  "ref": false
+ },
+ {
+  "no": 317,
+  "part": "第六部分",
+  "part_name": "遇水生成有毒气体的物质",
+  "name": "三氟化溴",
+  "cas": "7787-71-5",
+  "meta": "氟化氢，溴",
+  "qty": 2.5,
+  "ref": false
+ },
+ {
+  "no": 318,
+  "part": "第六部分",
+  "part_name": "遇水生成有毒气体的物质",
+  "name": "氟磺酸",
+  "cas": "7789-21-1",
+  "meta": "氟化氢",
+  "qty": 2.5,
+  "ref": false
+ },
+ {
+  "no": 319,
+  "part": "第六部分",
+  "part_name": "遇水生成有毒气体的物质",
+  "name": "五氟化溴",
+  "cas": "7789-30-2",
+  "meta": "氟化氢，溴",
+  "qty": 2.5,
+  "ref": false
+ },
+ {
+  "no": 320,
+  "part": "第六部分",
+  "part_name": "遇水生成有毒气体的物质",
+  "name": "磷化镁",
+  "cas": "12057-74-8",
+  "meta": "磷化氢",
+  "qty": 2.5,
+  "ref": false
+ },
+ {
+  "no": 321,
+  "part": "第六部分",
+  "part_name": "遇水生成有毒气体的物质",
+  "name": "磷化钠",
+  "cas": "12058-85-4",
+  "meta": "磷化氢",
+  "qty": 2.5,
+  "ref": false
+ },
+ {
+  "no": 322,
+  "part": "第六部分",
+  "part_name": "遇水生成有毒气体的物质",
+  "name": "磷化锶",
+  "cas": "12504-16-4",
+  "meta": "磷化氢",
+  "qty": 2.5,
+  "ref": false
+ },
+ {
+  "no": 323,
+  "part": "第六部分",
+  "part_name": "遇水生成有毒气体的物质",
+  "name": "磷化钾",
+  "cas": "20770-41-6",
+  "meta": "磷化氢",
+  "qty": 2.5,
+  "ref": false
+ },
+ {
+  "no": 324,
+  "part": "第六部分",
+  "part_name": "遇水生成有毒气体的物质",
+  "name": "磷化铝",
+  "cas": "20859-73-8",
+  "meta": "磷化氢",
+  "qty": 2.5,
+  "ref": false
+ },
+ {
+  "no": 325,
+  "part": "第六部分",
+  "part_name": "遇水生成有毒气体的物质",
+  "name": "乙酰氯",
+  "cas": "75-36-5",
+  "meta": "氯化氢",
+  "qty": 5.0,
+  "ref": false
+ },
+ {
+  "no": 326,
+  "part": "第六部分",
+  "part_name": "遇水生成有毒气体的物质",
+  "name": "甲基二氯硅烷",
+  "cas": "75-54-7",
+  "meta": "b/氯化氢",
+  "qty": 5.0,
+  "ref": false
+ },
+ {
+  "no": 327,
+  "part": "第六部分",
+  "part_name": "遇水生成有毒气体的物质",
+  "name": "乙烯基三氯硅烷",
+  "cas": "75-94-5",
+  "meta": "氯化氢",
+  "qty": 5.0,
+  "ref": false
+ },
+ {
+  "no": 328,
+  "part": "第六部分",
+  "part_name": "遇水生成有毒气体的物质",
+  "name": "丙酰氯",
+  "cas": "79-03-8",
+  "meta": "氯化氢",
+  "qty": 5.0,
+  "ref": false
+ },
+ {
+  "no": 329,
+  "part": "第六部分",
+  "part_name": "遇水生成有毒气体的物质",
+  "name": "氯乙酰氯",
+  "cas": "79-04-9",
+  "meta": "氯化氢",
+  "qty": 5.0,
+  "ref": false
+ },
+ {
+  "no": 330,
+  "part": "第六部分",
+  "part_name": "遇水生成有毒气体的物质",
+  "name": "异丁酰氯",
+  "cas": "79-30-1",
+  "meta": "氯化氢",
+  "qty": 5.0,
+  "ref": false
+ },
+ {
+  "no": 331,
+  "part": "第六部分",
+  "part_name": "遇水生成有毒气体的物质",
+  "name": "二氯乙酰氯",
+  "cas": "79-36-7",
+  "meta": "氯化氢",
+  "qty": 5.0,
+  "ref": false
+ },
+ {
+  "no": 332,
+  "part": "第六部分",
+  "part_name": "遇水生成有毒气体的物质",
+  "name": "二苯二氯硅烷",
+  "cas": "80-10-4",
+  "meta": "氯化氢",
+  "qty": 5.0,
+  "ref": false
+ },
+ {
+  "no": 333,
+  "part": "第六部分",
+  "part_name": "遇水生成有毒气体的物质",
+  "name": "环己基三氯硅烷",
+  "cas": "98-12-4",
+  "meta": "氯化氢",
+  "qty": 5.0,
+  "ref": false
+ },
+ {
+  "no": 334,
+  "part": "第六部分",
+  "part_name": "遇水生成有毒气体的物质",
+  "name": "苯基三氯硅烷",
+  "cas": "98-13-5",
+  "meta": "氯化氢",
+  "qty": 5.0,
+  "ref": false
+ },
+ {
+  "no": 335,
+  "part": "第六部分",
+  "part_name": "遇水生成有毒气体的物质",
+  "name": "烯丙基三氯硅烷",
+  "cas": "107-37-9",
+  "meta": "氯化氢",
+  "qty": 5.0,
+  "ref": false
+ },
+ {
+  "no": 336,
+  "part": "第六部分",
+  "part_name": "遇水生成有毒气体的物质",
+  "name": "戊基三氯硅烷",
+  "cas": "107-72-2",
+  "meta": "氯化氢",
+  "qty": 5.0,
+  "ref": false
+ },
+ {
+  "no": 337,
+  "part": "第六部分",
+  "part_name": "遇水生成有毒气体的物质",
+  "name": "十八烷基三氯硅烷",
+  "cas": "112-04-9",
+  "meta": "氯化氢",
+  "qty": 5.0,
+  "ref": false
+ },
+ {
+  "no": 338,
+  "part": "第六部分",
+  "part_name": "遇水生成有毒气体的物质",
+  "name": "乙基三氯硅烷",
+  "cas": "115-21-9",
+  "meta": "氯化氢",
+  "qty": 5.0,
+  "ref": false
+ },
+ {
+  "no": 339,
+  "part": "第六部分",
+  "part_name": "遇水生成有毒气体的物质",
+  "name": "丙基三氯硅烷",
+  "cas": "141-57-1",
+  "meta": "氯化氢",
+  "qty": 5.0,
+  "ref": false
+ },
+ {
+  "no": 340,
+  "part": "第六部分",
+  "part_name": "遇水生成有毒气体的物质",
+  "name": "甲基苯基二氯硅烷",
+  "cas": "149-74-6",
+  "meta": "氯化氢",
+  "qty": 5.0,
+  "ref": false
+ },
+ {
+  "no": 341,
+  "part": "第六部分",
+  "part_name": "遇水生成有毒气体的物质",
+  "name": "乙酰溴",
+  "cas": "506-96-7",
+  "meta": "溴化氢",
+  "qty": 5.0,
+  "ref": false
+ },
+ {
+  "no": 342,
+  "part": "第六部分",
+  "part_name": "遇水生成有毒气体的物质",
+  "name": "乙酰碘",
+  "cas": "507-02-8",
+  "meta": "碘化氢",
+  "qty": 5.0,
+  "ref": false
+ },
+ {
+  "no": 343,
+  "part": "第六部分",
+  "part_name": "遇水生成有毒气体的物质",
+  "name": "己基三氯硅烷",
+  "cas": "928-65-4",
+  "meta": "氯化氢",
+  "qty": 5.0,
+  "ref": false
+ },
+ {
+  "no": 344,
+  "part": "第六部分",
+  "part_name": "遇水生成有毒气体的物质",
+  "name": "乙基苯基二氯硅烷",
+  "cas": "1125-27-5",
+  "meta": "氯化氢",
+  "qty": 5.0,
+  "ref": false
+ },
+ {
+  "no": 345,
+  "part": "第六部分",
+  "part_name": "遇水生成有毒气体的物质",
+  "name": "二乙基二氯硅烷",
+  "cas": "1719-53-5",
+  "meta": "氯化氢",
+  "qty": 5.0,
+  "ref": false
+ },
+ {
+  "no": 346,
+  "part": "第六部分",
+  "part_name": "遇水生成有毒气体的物质",
+  "name": "乙基二氯硅烷",
+  "cas": "1789-58-8",
+  "meta": "氯化氢",
+  "qty": 5.0,
+  "ref": false
+ },
+ {
+  "no": 347,
+  "part": "第六部分",
+  "part_name": "遇水生成有毒气体的物质",
+  "name": "十二烷基三氯硅烷",
+  "cas": "4484-72-4",
+  "meta": "氯化氢",
+  "qty": 5.0,
+  "ref": false
+ },
+ {
+  "no": 348,
+  "part": "第六部分",
+  "part_name": "遇水生成有毒气体的物质",
+  "name": "正辛基三氯硅烷",
+  "cas": "5283-66-9",
+  "meta": "氯化氢",
+  "qty": 5.0,
+  "ref": false
+ },
+ {
+  "no": 349,
+  "part": "第六部分",
+  "part_name": "遇水生成有毒气体的物质",
+  "name": "壬基三氯硅烷",
+  "cas": "5283-67-0",
+  "meta": "氯化氢",
+  "qty": 5.0,
+  "ref": false
+ },
+ {
+  "no": 350,
+  "part": "第六部分",
+  "part_name": "遇水生成有毒气体的物质",
+  "name": "十六烷基三氯硅烷",
+  "cas": "5894-60-0",
+  "meta": "氯化氢",
+  "qty": 5.0,
+  "ref": false
+ },
+ {
+  "no": 351,
+  "part": "第六部分",
+  "part_name": "遇水生成有毒气体的物质",
+  "name": "三氯化铝",
+  "cas": "7446-70-0",
+  "meta": "氯化氢",
+  "qty": 5.0,
+  "ref": false
+ },
+ {
+  "no": 352,
+  "part": "第六部分",
+  "part_name": "遇水生成有毒气体的物质",
+  "name": "亚硫酸锌",
+  "cas": "7488-52-0",
+  "meta": "硫化氢，二氧化硫",
+  "qty": 5.0,
+  "ref": false
+ },
+ {
+  "no": 353,
+  "part": "第六部分",
+  "part_name": "遇水生成有毒气体的物质",
+  "name": "正丁基三氯硅烷",
+  "cas": "7521-80-4",
+  "meta": "氯化氢",
+  "qty": 5.0,
+  "ref": false
+ },
+ {
+  "no": 354,
+  "part": "第六部分",
+  "part_name": "遇水生成有毒气体的物质",
+  "name": "氯化亚砜",
+  "cas": "7719-09-7",
+  "meta": "氯化氢，二氧化硫",
+  "qty": 5.0,
+  "ref": false
+ },
+ {
+  "no": 355,
+  "part": "第六部分",
+  "part_name": "遇水生成有毒气体的物质",
+  "name": "三溴化铝",
+  "cas": "7727-15-3",
+  "meta": "溴化氢",
+  "qty": 5.0,
+  "ref": false
+ },
+ {
+  "no": 356,
+  "part": "第六部分",
+  "part_name": "遇水生成有毒气体的物质",
+  "name": "亚硫酸氢钾",
+  "cas": "7773-03-7",
+  "meta": "硫化氢，二氧化硫",
+  "qty": 5.0,
+  "ref": false
+ },
+ {
+  "no": 357,
+  "part": "第六部分",
+  "part_name": "遇水生成有毒气体的物质",
+  "name": "连二亚硫酸钠",
+  "cas": "7775-14-6",
+  "meta": "硫化氢，二氧化硫",
+  "qty": 5.0,
+  "ref": false
+ },
+ {
+  "no": 358,
+  "part": "第六部分",
+  "part_name": "遇水生成有毒气体的物质",
+  "name": "连二亚硫酸锌",
+  "cas": "7779-86-4",
+  "meta": "硫化氢，二氧化硫",
+  "qty": 5.0,
+  "ref": false
+ },
+ {
+  "no": 359,
+  "part": "第六部分",
+  "part_name": "遇水生成有毒气体的物质",
+  "name": "三溴化磷",
+  "cas": "7789-60-8",
+  "meta": "溴化氢",
+  "qty": 5.0,
+  "ref": false
+ },
+ {
+  "no": 360,
+  "part": "第六部分",
+  "part_name": "遇水生成有毒气体的物质",
+  "name": "五溴化磷",
+  "cas": "7789-69-7",
+  "meta": "溴化氢",
+  "qty": 5.0,
+  "ref": false
+ },
+ {
+  "no": 361,
+  "part": "第六部分",
+  "part_name": "遇水生成有毒气体的物质",
+  "name": "硫酰氯",
+  "cas": "7791-25-5",
+  "meta": "氯化氢",
+  "qty": 5.0,
+  "ref": false
+ },
+ {
+  "no": 362,
+  "part": "第六部分",
+  "part_name": "遇水生成有毒气体的物质",
+  "name": "五氯化磷",
+  "cas": "10026-13-8",
+  "meta": "氯化氢",
+  "qty": 5.0,
+  "ref": false
+ },
+ {
+  "no": 363,
+  "part": "第六部分",
+  "part_name": "遇水生成有毒气体的物质",
+  "name": "三溴化硼",
+  "cas": "10294-33-4",
+  "meta": "溴化氢",
+  "qty": 5.0,
+  "ref": false
+ },
+ {
+  "no": 364,
+  "part": "第六部分",
+  "part_name": "遇水生成有毒气体的物质",
+  "name": "二氯化硫",
+  "cas": "10545-99-0",
+  "meta": "氯化氢，硫化氢，二氧 化硫",
+  "qty": 5.0,
+  "ref": false
+ },
+ {
+  "no": 365,
+  "part": "第六部分",
+  "part_name": "遇水生成有毒气体的物质",
+  "name": "四氯化硫",
+  "cas": "13451-08-6",
+  "meta": "氯化氢，硫化氢，二氧 化硫",
+  "qty": 5.0,
+  "ref": false
+ },
+ {
+  "no": 366,
+  "part": "第六部分",
+  "part_name": "遇水生成有毒气体的物质",
+  "name": "亚硫酸氢钙",
+  "cas": "13780-03-5",
+  "meta": "硫化氢，二氧化硫",
+  "qty": 5.0,
+  "ref": false
+ },
+ {
+  "no": 367,
+  "part": "第六部分",
+  "part_name": "遇水生成有毒气体的物质",
+  "name": "连二亚硫酸钾",
+  "cas": "14293-73-3",
+  "meta": "硫化氢，二氧化硫",
+  "qty": 5.0,
+  "ref": false
+ },
+ {
+  "no": 368,
+  "part": "第六部分",
+  "part_name": "遇水生成有毒气体的物质",
+  "name": "铬酰氯",
+  "cas": "14977-61-8",
+  "meta": "氯化氢",
+  "qty": 5.0,
+  "ref": false
+ },
+ {
+  "no": 369,
+  "part": "第六部分",
+  "part_name": "遇水生成有毒气体的物质",
+  "name": "连二亚硫酸钙",
+  "cas": "15512-36-4",
+  "meta": "硫化氢，二氧化硫",
+  "qty": 5.0,
+  "ref": false
+ },
+ {
+  "no": 370,
+  "part": "第六部分",
+  "part_name": "遇水生成有毒气体的物质",
+  "name": "二苄基二氯硅烷",
+  "cas": "18414-36-3",
+  "meta": "氯化氢",
+  "qty": 5.0,
+  "ref": false
+ },
+ {
+  "no": 371,
+  "part": "第六部分",
+  "part_name": "遇水生成有毒气体的物质",
+  "name": "氯苯基三氯硅烷",
+  "cas": "26571-79-9",
+  "meta": "氯化氢",
+  "qty": 5.0,
+  "ref": false
+ },
+ {
+  "no": 372,
+  "part": "第六部分",
+  "part_name": "遇水生成有毒气体的物质",
+  "name": "二氯苯基三氯硅烷",
+  "cas": "27137-85-5",
+  "meta": "氯化氢",
+  "qty": 5.0,
+  "ref": false
+ },
+ {
+  "no": 373,
+  "part": "第六部分",
+  "part_name": "遇水生成有毒气体的物质",
+  "name": "金属卤代烷",
+  "cas": "/",
+  "meta": "氯化氢",
+  "qty": 5.0,
+  "ref": false
+ },
+ {
+  "no": 374,
+  "part": "第六部分",
+  "part_name": "遇水生成有毒气体的物质",
+  "name": "二氨基镁",
+  "cas": "7803-54-5",
+  "meta": "氨气",
+  "qty": 10.0,
+  "ref": false
+ },
+ {
+  "no": 375,
+  "part": "第六部分",
+  "part_name": "遇水生成有毒气体的物质",
+  "name": "氮化锂",
+  "cas": "26134-62-3",
+  "meta": "氨气",
+  "qty": 10.0,
+  "ref": false
+ },
+ {
+  "no": 376,
+  "part": "第七部分",
+  "part_name": "重金属及其化合物",
+  "name": "铜及其化合物（以铜离子计）",
+  "cas": "/",
+  "meta": "b, d",
+  "qty": 0.25,
+  "ref": false
+ },
+ {
+  "no": 377,
+  "part": "第七部分",
+  "part_name": "重金属及其化合物",
+  "name": "锑及其化合物（以锑计）",
+  "cas": "/",
+  "meta": "a",
+  "qty": 0.25,
+  "ref": false
+ },
+ {
+  "no": 378,
+  "part": "第七部分",
+  "part_name": "重金属及其化合物",
+  "name": "铊及其化合物（以铊计）",
+  "cas": "/",
+  "meta": "b",
+  "qty": 0.25,
+  "ref": false
+ },
+ {
+  "no": 379,
+  "part": "第七部分",
+  "part_name": "重金属及其化合物",
+  "name": "钼及其化合物（以钼计）",
+  "cas": "/",
+  "meta": "a",
+  "qty": 0.25,
+  "ref": false
+ },
+ {
+  "no": 380,
+  "part": "第七部分",
+  "part_name": "重金属及其化合物",
+  "name": "钒及其化合物（以钒计）",
+  "cas": "/",
+  "meta": "a",
+  "qty": 0.25,
+  "ref": false
+ },
+ {
+  "no": 381,
+  "part": "第七部分",
+  "part_name": "重金属及其化合物",
+  "name": "镍及其化合物（以镍计）",
+  "cas": "/",
+  "meta": "d",
+  "qty": 0.25,
+  "ref": false
+ },
+ {
+  "no": 382,
+  "part": "第七部分",
+  "part_name": "重金属及其化合物",
+  "name": "钴及其化合物（以钴计）",
+  "cas": "/",
+  "meta": "",
+  "qty": 0.25,
+  "ref": false
+ },
+ {
+  "no": 383,
+  "part": "第七部分",
+  "part_name": "重金属及其化合物",
+  "name": "银及其化合物（以银计）",
+  "cas": "/",
+  "meta": "",
+  "qty": 0.25,
+  "ref": false
+ },
+ {
+  "no": 384,
+  "part": "第七部分",
+  "part_name": "重金属及其化合物",
+  "name": "铬及其化合物（以铬计）",
+  "cas": "/",
+  "meta": "",
+  "qty": 0.25,
+  "ref": false
+ },
+ {
+  "no": 385,
+  "part": "第七部分",
+  "part_name": "重金属及其化合物",
+  "name": "锰及其化合物（以锰计）",
+  "cas": "/",
+  "meta": "a, d",
+  "qty": 0.25,
+  "ref": false
+ },
+ {
+  "no": 386,
+  "part": "第八部分",
+  "part_name": "其他类物质及污染物",
+  "name": "健康危险急性毒性物质（类别1）",
+  "cas": "/",
+  "meta": "a, b",
+  "qty": 5.0,
+  "ref": true
+ },
+ {
+  "no": 387,
+  "part": "第八部分",
+  "part_name": "其他类物质及污染物",
+  "name": "NH3-N浓度≥2000mg/L的废液",
+  "cas": "/",
+  "meta": "c",
+  "qty": 5.0,
+  "ref": false
+ },
+ {
+  "no": 388,
+  "part": "第八部分",
+  "part_name": "其他类物质及污染物",
+  "name": "CODCr浓度≥10000mg/L的有机废液",
+  "cas": "/",
+  "meta": "a, b",
+  "qty": 10.0,
+  "ref": false
+ },
+ {
+  "no": 389,
+  "part": "第八部分",
+  "part_name": "其他类物质及污染物",
+  "name": "健康危险急性毒性物质（类别2，类别3）",
+  "cas": "/",
+  "meta": "a, b, c",
+  "qty": 50.0,
+  "ref": true
+ },
+ {
+  "no": 390,
+  "part": "第八部分",
+  "part_name": "其他类物质及污染物",
+  "name": "危害水环境物质（急性毒性类别：急性1，慢性毒性类别：慢性1）",
+  "cas": "/",
+  "meta": "",
+  "qty": 100.0,
+  "ref": true
+ },
+ {
+  "no": 391,
+  "part": "第八部分",
+  "part_name": "其他类物质及污染物",
+  "name": "危害水环境物质（慢性毒性类别：慢性2）",
+  "cas": "/",
+  "meta": "",
+  "qty": 200.0,
+  "ref": true
+ },
+ {
+  "no": 392,
+  "part": "第八部分",
+  "part_name": "其他类物质及污染物",
+  "name": "油类物质（矿物油类，如石油、汽油、柴油等；生物柴油等）",
+  "cas": "/",
+  "meta": "a, b",
+  "qty": 2500.0,
+  "ref": true
+ }
+]
