@@ -52,6 +52,21 @@ def test_precheck():
     c = precheck.scan_consistency(text)
     check("报告时限扫描≥2条", len(c["report_time"]) >= 2, str(len(c["report_time"])))
 
+    # 回归测试：敏感目标表不触发 Q 值误报、错写标准号与未来年份检测
+    extra = (
+        "| 环境要素 | 环境保护对象名称 | 方位 | 最近距离（m） | 规模 |\n"
+        "|---|---|---|---|---|\n"
+        "| 水环境 | 条堆河 | E | 413 | 小型 |\n\n"
+        "参考标准：《大气污染物综合排放标准》（GB32/4041-2021）、《环境空气质量标准》（GB3095-2026）、主席令[2028]6号、《安全法》。\n"
+    )
+    q_extra = precheck.check_q(extra, db)
+    check("敏感目标表不误算入 Q 值", q_extra["computed_q"] is None and not q_extra["rows"], str(q_extra))
+    r_extra = " || ".join(f["message"] for f in precheck.check_regs(extra, "2026-12-18", reg))
+    check("识别 GB32 错写", "GB32/4041-2021" in r_extra, r_extra)
+    check("识别 GB3095-2026 年号错误", "GB3095-2026" in r_extra, r_extra)
+    check("识别未来主席令文号", "2028" in r_extra, r_extra)
+    check("识别《安全法》漏字", "安全法" in r_extra, r_extra)
+
 
 def test_validate():
     print("2) validate_review.py 校验")

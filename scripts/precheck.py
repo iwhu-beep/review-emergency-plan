@@ -159,6 +159,37 @@ def check_regs(text, review_date, reg):
                 f"未检索到“{exp['name']}”（{exp['hint']}），请核对编制依据是否缺项",
                 "", "在依据中补充引用并核对现行版本", 0)
 
+    # 1.8 错写地方标准号、未来/错误标准年号与法名漏字
+    for m in re.finditer(r"GB\s*32/\d+(?:\.\d+)?(?:\s*-\s*\d{4})?", text, re.I):
+        add(findings, "中", "引用规范",
+            f"疑似将地方标准“DB32/...”错写为“{m.group(0).strip()}”",
+            _ctx(text, m.start(), m.end()), "核对并更正为 DB32/...", _lineno(text, m.start()))
+
+    try:
+        rev_year = int(review_date[:4])
+    except Exception:
+        rev_year = 2026
+    for m in STD_RE.finditer(text):
+        ym = re.search(r"-(\d{4})$", m.group(0).replace(" ", ""))
+        if ym and int(ym.group(1)) > rev_year:
+            add(findings, "高", "法规时效",
+                f"标准“{m.group(0).strip()}”年号晚于审核年份 {rev_year}，疑似年号笔误",
+                _ctx(text, m.start(), m.end()), "核对现行有效标准年号（如 GB 3095-2012）", _lineno(text, m.start()))
+    for m in re.finditer(r"GB\s*3095\s*-\s*2026", text, re.I):
+        if rev_year >= 2026:
+            add(findings, "高", "法规时效",
+                f"标准“{m.group(0).strip()}”疑似年号错误，现行《环境空气质量标准》为 GB 3095-2012（含2018年修改单）",
+                _ctx(text, m.start(), m.end()), "核对并更正为 GB 3095-2012", _lineno(text, m.start()))
+    for m in re.finditer(r"主席令\s*[\[〔（(]\s*(\d{4})\s*[\]〕）)]\s*\d+\s*号", text):
+        if int(m.group(1)) > rev_year:
+            add(findings, "高", "法规时效",
+                f"引用的“{m.group(0).strip()}”年份晚于审核年份 {rev_year}，疑似虚假或笔误文号",
+                _ctx(text, m.start(), m.end()), "核实法律修正案主席令文号", _lineno(text, m.start()))
+    for m in re.finditer(r"《(?:中华人民共和国)?安全法》", text):
+        add(findings, "中", "引用规范",
+            f"法律名称疑似漏字：“{m.group(0)}”（应为《安全生产法》或《国家安全法》）",
+            _ctx(text, m.start(), m.end()), "核对并补全法律名称", _lineno(text, m.start()))
+
     return findings
 
 
@@ -280,12 +311,28 @@ def _match_substance(cells, db):
     return best[1], best[2], best[3]
 
 
+def _is_non_q_table(tbl):
+    """跳过敏感目标/受体表、设备表等非风险物质/Q值表，避免将距离(m)等数值误算入 Q 值。"""
+    if not tbl:
+        return False
+    first = "".join(tbl[0]["cells"]).replace(" ", "")
+    if any(k in first for k in ("临界量", "Q值", "比值")):
+        return False
+    if any(k in first for k in ("敏感目标", "环境保护目标", "环境保护对象", "距离", "方位", "环境要素")):
+        return True
+    if any(k in first for k in ("设备名称", "规格型号", "规格/型号")):
+        return True
+    return False
+
+
 def check_q(text, db):
     res = {"rows": [], "computed_q": None, "declared_q": [], "issues": [], "omission_candidates": [], "table_found": False}
     tables = _parse_tables(text)
     matched_nos = set()
     any_table = False
     for tbl in tables:
+        if _is_non_q_table(tbl):
+            continue
         hdr = None
         for r in tbl:
             cells = r["cells"]
@@ -434,14 +481,24 @@ def check_q(text, db):
 # --------------------------------------------------------------------------- #
 # 3. 关键口径扫描 / 结构完整性
 # --------------------------------------------------------------------------- #
+TEMPLATE_CLUE_KWS = [
+    "喷射雾状碱液", "抗溶性泡沫", "安全生产调度中心", "环保应急组",
+    "应急消防组", "疏散警戒组", "通讯联络组", "向估算应急指挥部",
+]
+
+
 def scan_consistency(text):
-    out = {"report_time": [], "risk_level": [], "q_mentions": [], "unit_counts": {}}
+    out = {"report_time": [], "risk_level": [], "q_mentions": [], "template_clues": [], "unit_counts": {}}
     for m in re.finditer(r"[^\n。；;]{0,30}[0-9一二三四五六七八九十]+\s*(?:小时|分钟)\s*内[^\n。；;]{0,30}", text):
         out["report_time"].append({"line": _lineno(text, m.start()), "text": re.sub(r"\s+", " ", m.group(0)).strip()})
     for m in re.finditer(r"[^\n。；;]{0,25}(?:一般|较大|重大|低)[-—－]?(?:大气|水)?(?:环境)?风险[^\n。；;]{0,25}", text):
         out["risk_level"].append({"line": _lineno(text, m.start()), "text": re.sub(r"\s+", " ", m.group(0)).strip()})
     for m in re.finditer(r"[^\n。；;]{0,20}Q\s*(?:值)?[^\n。；;]{0,35}", text):
         out["q_mentions"].append({"line": _lineno(text, m.start()), "text": re.sub(r"\s+", " ", m.group(0)).strip()})
+    for kw in TEMPLATE_CLUE_KWS:
+        m = re.search(re.escape(kw), text)
+        if m:
+            out["template_clues"].append({"line": _lineno(text, m.start()), "keyword": kw, "text": _ctx(text, m.start(), m.end())})
     out["report_time"] = out["report_time"][:15]
     out["risk_level"] = out["risk_level"][:15]
     out["q_mentions"] = out["q_mentions"][:15]
@@ -539,6 +596,11 @@ def render_md(res, src, review_date):
     if not c["q_mentions"]:
         L.append("- 未识别")
     L.append("")
+    if c.get("template_clues"):
+        L.append("**模板残留/虚构机构线索（需核实企业实际是否涉及）：**")
+        for x in c["template_clues"]:
+            L.append(f"- 行 {x['line']}（{x['keyword']}）：{x['text']}")
+        L.append("")
 
     L.append("## 四、结构完整性初筛")
     L.append("")
