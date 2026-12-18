@@ -10,6 +10,14 @@
 4. **结构化输出**：`review.json`（Schema 校验、结论与不予通过项一致性门禁）。
 5. **自动填表**：把结论、勾选项、评审过程、总体评价、修改意见和建议写入评审意见表模板，保留原表格样式与合并单元格；不覆盖模板。
 
+## 安装
+
+```bash
+git clone https://github.com/iwhu-beep/review-emergency-plan.git ~/.workbuddy-ai/skills/review-emergency-plan
+```
+
+也可下载仓库压缩包，解压后放到 `~/.workbuddy-ai/skills/review-emergency-plan/`（确保 `SKILL.md` 位于该目录根下）。
+
 ## 快速开始
 
 ```bash
