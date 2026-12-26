@@ -11,6 +11,7 @@
 - 只改文字，不重建文档：沿用模板原有段落样式、字体、表格与合并单元格；
 - 修改意见和建议按“小标题 + 1、2、3、…”逐段写入，段落格式克隆模板正文段落；
 - 复选框段落（评审方式/评审结论/不予通过项）按选项重写，☑□ 使用 Segoe UI Emoji 字体；
+- 生成文件不带页眉横线：输出前移除 Header 样式下边框与页眉段落直接边框；
 - 不覆盖模板：默认输出到新文件。
 """
 import argparse
@@ -95,6 +96,26 @@ def fmt_date_cn(date_str):
 
 def strip_leading_number(item):
     return re.sub(r"^\s*(?:\d+、|[（(]\d+[)）])\s*", "", item).strip()
+
+
+def _strip_para_borders(p_element):
+    pPr = p_element.find(qn("w:pPr"))
+    if pPr is None:
+        return
+    for bdr in pPr.findall(qn("w:pBdr")):
+        pPr.remove(bdr)
+
+
+def remove_header_borders(doc):
+    """去掉页眉横线：移除 Header 样式下边框与各节页眉段落的直接边框。"""
+    for style in doc.styles:
+        name = (style.name or "").lower()
+        if name == "header" or name.startswith("header "):
+            _strip_para_borders(style.element)
+    for section in doc.sections:
+        for part in (section.header, section.first_page_header, section.even_page_header):
+            for p in part.paragraphs:
+                _strip_para_borders(p._element)
 
 
 # --------------------------------------------------------------------------- #
@@ -242,6 +263,7 @@ def fill(template, review, out):
     fill_process_and_overall(table, review)
     fill_issue_list(table, review)
     fill_comments(table, review)
+    remove_header_borders(doc)
     doc.save(out)
     return out
 

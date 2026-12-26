@@ -1,5 +1,9 @@
 # 变更记录
 
+## 1.0.2 (2026-12-26)
+
+- 生成 docx 不再带页眉横线：移除内置模板 Header 样式下边框；`fill_review_form.py` 输出前主动移除 Header 样式边框与页眉段落直接边框（自定义模板同样生效），`make_blank_template.py` 生成空白模板时同步去除；`selftest.py` 新增“生成文件无页眉横线”断言。
+
 ## 1.0.1 (2026-12-18)
 
 - `extract_text.py`：新增 `.docm` 支持；当 `python-docx` 因损坏关系（如 `NULL`）解析失败时自动回退至 `word/document.xml` 提取；自动统计并标注内嵌图片数量（`word/media/`），避免误报缺图。

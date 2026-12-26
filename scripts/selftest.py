@@ -20,6 +20,7 @@ sys.path.insert(0, str(SCRIPTS))
 import precheck  # noqa: E402
 import validate_review  # noqa: E402
 from docx import Document  # noqa: E402
+from docx.oxml.ns import qn  # noqa: E402
 
 FAILS = []
 
@@ -113,6 +114,9 @@ def test_fill():
         t = d.tables[0]
         title = next((p.text for p in d.paragraphs if "评审意见表" in p.text and "低环境风险" not in p.text), "")
         check("标题写入企业名", title.startswith("江苏上善纸业有限公司"), title)
+        header_style = next((s for s in d.styles if (s.name or "").lower() == "header"), None)
+        header_pPr = header_style.element.find(qn("w:pPr")) if header_style is not None else None
+        check("生成文件无页眉横线", header_pPr is None or header_pPr.find(qn("w:pBdr")) is None)
         check("评审时间写入", "2026年12月17日" in t.rows[0].cells[0].paragraphs[0].text)
         check("评审方式勾选函审", "☑函审" in t.rows[1].cells[0].paragraphs[0].text)
         check("评审结论勾选原则通过", "☑原则通过但需进行修改复核" in t.rows[2].cells[0].paragraphs[0].text)

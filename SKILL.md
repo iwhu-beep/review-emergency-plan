@@ -1,6 +1,6 @@
 ---
 name: review-emergency-plan
-version: 1.0.0
+version: 1.0.2
 license: MIT
 agent_created: true
 description: 审核企业事业单位突发环境事件应急预案（含环境风险评估报告、环境应急资源调查报告、综合/专项/现场处置预案、编制说明、"一图两单两卡"及附图附件），按现行法规标准识别问题、判定 8 项不予通过项、形成评审结论与修改意见，并自动填写《突发环境事件应急预案评审意见表》Word 模板（默认江苏低环境风险 Q值小于1 简化表，可用 --template 指定同结构模板）。当用户提到突发环境事件应急预案、环境应急预案审核、预案评审意见表、风险评估报告审核、Q值核算、一图两单两卡、应急资源调查报告时使用。
@@ -120,7 +120,7 @@ python scripts/precheck.py extracted.md --date 2026-12-18 --out precheck.md
 ```json
 {
   "schema_version": "1.0",
-  "meta": {"review_date": "2026-12-18", "skill_version": "1.0.0", "source_files": ["预案送审稿.docx"], "tools_run": ["extract_text.py", "precheck.py", "validate_review.py"]},
+  "meta": {"review_date": "2026-12-18", "skill_version": "1.0.2", "source_files": ["预案送审稿.docx"], "tools_run": ["extract_text.py", "precheck.py", "validate_review.py"]},
   "company": "江苏上善纸业有限公司",
   "meeting": {"date": "2026-12-17", "location": "", "method": "函审", "method_other": "", "expert_count": 3},
   "conclusion": "原则通过但需进行修改复核",

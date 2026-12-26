@@ -15,7 +15,7 @@ import sys
 from docx import Document
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-from fill_review_form import set_checkbox_text, set_text  # noqa: E402
+from fill_review_form import remove_header_borders, set_checkbox_text, set_text  # noqa: E402
 
 
 def build(src, out):
@@ -57,6 +57,7 @@ def build(src, out):
         p._element.getparent().remove(p._element)
     if len(cell.paragraphs) > 1:
         set_text(cell.paragraphs[1], "全面核实预案内容，注意专业性、时效性，删除与项目无关的依据。")
+    remove_header_borders(doc)
     os.makedirs(os.path.dirname(os.path.abspath(out)), exist_ok=True)
     doc.save(out)
     print(f"[OK] 空白模板已生成：{out}")
